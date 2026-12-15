@@ -582764,6 +582764,483 @@
           "UltraTech": "positive"
         }
       }
+    },
+    "df9fb4e27ee9ba07": {
+      "id": "df9fb4e27ee9ba07",
+      "title": "JP Morgan, Jefferies cut S&amp;P 500 targets as AI risks and Fed uncertainty cloud outlook",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms",
+      "summary": "J.P. Morgan and Jefferies have lowered their 2027 year end S&amp;P 500 targets amid growing concerns over Federal Reserve policy, AI investment risks and market valuations. While both brokerages continue to expect earnings growth, their revised forecasts signal a more cautious outlook for US equities as the market rally loses momentum.",
+      "pub": "15 Dec 23:07 IST",
+      "pub_dt": "2026-12-15T17:37:25+00:00",
+      "sectors": [
+        "Autos",
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Major brokerages cutting S&P 500 targets signals reduced earnings growth expectations and valuation compression risk. Fed policy uncertainty and AI investment concerns directly impact discount rates and capex returns for tech-heavy indices, pressuring near-term equity valuations.",
+        "stocks": {}
+      }
+    },
+    "581e35f0fc0d06f0": {
+      "id": "581e35f0fc0d06f0",
+      "title": "US stocks waver as Oracle rally offsets losses in financial and healthcare shares",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-as-oracle-results-rekindle-ai-trade/articleshow/136762815.cms",
+      "summary": "Wall Street traded mixed Tuesday as Oracle's 9.4% rally, following an upbeat revenue outlook and $42 billion in contracts with Google and Meta, offset losses in financial and healthcare shares. Technology stocks advanced, while Nvidia fell amid doubts about AI investment returns. November producer prices eased, but services inflation remained a concern.",
+      "pub": "15 Dec 20:07 IST",
+      "pub_dt": "2026-12-15T14:37:53+00:00",
+      "sectors": [
+        "Autos",
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "mixed",
+        "reasoning": "Oracle's strong revenue guidance and $42B contract wins are positive for cloud/enterprise software earnings, but Nvidia's weakness amid AI ROI doubts and financial/healthcare losses suggest market concerns about AI capex sustainability are offsetting tech gains.",
+        "stocks": {}
+      }
+    },
+    "9f9b19460c982467": {
+      "id": "9f9b19460c982467",
+      "title": "US Stock Market Live Updates: Dow plunges over 500 pts as Fed, AI concerns persist",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-oracle-nvidia-tesla-microsoft-alphabet-cloudflare-mic-ron-broadcom-ai-stocks-earnings-treasury-yields-federal-reserve-inflation-news-15th-december-2026/liveblog/136760477.cms",
+      "summary": "",
+      "pub": "15 Dec 18:40 IST",
+      "pub_dt": "2026-12-15T13:10:39+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Dow decline amid persistent Fed and AI concerns indicates broad-based risk-off sentiment. Fed policy uncertainty directly impacts discount rates and equity risk premiums, while AI doubts reduce growth expectations for tech stocks.",
+        "stocks": {}
+      }
+    },
+    "127ce583bda4d106": {
+      "id": "127ce583bda4d106",
+      "title": "Cloud bursts spur cyber cover demand",
+      "link": "https://economictimes.indiatimes.com/industry/banking/finance/insure/disruptions-at-cloud-service-providers-spur-cyber-cover-demand/articleshow/136769111.cms",
+      "summary": "",
+      "pub": "16 Dec 00:05 IST",
+      "pub_dt": "2026-12-15T18:35:22+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "Rising cyber attack incidents (cloud bursts) drive increased demand for cybersecurity and insurance products. This structural tailwind supports revenue growth and pricing power for IT security vendors amid elevated data breach risks.",
+        "stocks": {}
+      }
+    },
+    "b2f169fbb5078b43": {
+      "id": "b2f169fbb5078b43",
+      "title": "Nykaa buys 55% of Deepika Padukone’s 82°E",
+      "link": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/nykaa-acquires-55-stake-in-deepika-padukones-82e-for-rs-40-4-crore/articleshow/136765845.cms",
+      "summary": "",
+      "pub": "15 Dec 22:07 IST",
+      "pub_dt": "2026-12-15T16:37:22+00:00",
+      "sectors": [
+        "E-Commerce"
+      ],
+      "stocks": [
+        "Nykaa"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "Nykaa's acquisition of majority stake in 82°E (Deepika Padukone's brand) expands beauty/personal care portfolio and leverages celebrity endorsement for growth. This M&A adds new revenue stream and enhances omnichannel positioning in high-margin beauty segment.",
+        "stocks": {
+          "Nykaa": "positive"
+        }
+      }
+    },
+    "6c28d00d73c7000e": {
+      "id": "6c28d00d73c7000e",
+      "title": "Take a look at what the India-US trade deal means",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/take-a-pictoral-look-at-what-the-india-us-trade-deal-means-for-the-country/articleshow/136769014.cms",
+      "summary": "",
+      "pub": "15 Dec 23:52 IST",
+      "pub_dt": "2026-12-15T18:22:22+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "India-US trade deal implications require detailed analysis of specific tariff/policy changes, sector-wise impact, and competitive advantages. Without concrete details on deal terms, directional impact on Indian exporters/importers remains unclear.",
+        "stocks": {}
+      }
+    },
+    "5dd10dd253e649ac": {
+      "id": "5dd10dd253e649ac",
+      "title": "Nvidia wipes out all gains since Huang's return",
+      "link": "https://economictimes.indiatimes.com/world/business/nvidias-historic-stock-wipeout-erases-all-gains-since-jensen-huangs-return-as-ceo-what-the-nvda-crash-means-for-your-401k/articleshow/136764986.cms",
+      "summary": "",
+      "pub": "15 Dec 22:45 IST",
+      "pub_dt": "2026-12-15T17:15:57+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Nvidia erasing all gains since Jensen Huang's return signals fundamental concerns about AI capex ROI and valuation sustainability. This reverses the AI-driven rally narrative and indicates market repricing of semiconductor demand expectations downward.",
+        "stocks": {}
+      }
+    },
+    "745c1671783d8d85": {
+      "id": "745c1671783d8d85",
+      "title": "Rs 3.42cr gold gains in 30 days, end in Rs 12cr loss",
+      "link": "https://economictimes.indiatimes.com/news/new-updates/gold-investor-sees-rs-3-42-crore-profit-within-30-days-asked-to-pay-income-tax-when-he-tried-to-withdraw-money-from-his-account-loses-rs-6-09-crore-more-than-investment/articleshow/136766246.cms",
+      "summary": "",
+      "pub": "15 Dec 23:13 IST",
+      "pub_dt": "2026-12-15T17:43:23+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Volatile gold price movements (₹3.42cr gain reversed to ₹12cr loss in 30 days) reflect macro uncertainty and shifting risk appetite. Limited sectoral impact unless tied to specific commodity-linked businesses; primarily a macro macro indicator.",
+        "stocks": {}
+      }
+    },
+    "160da0facd0654e8": {
+      "id": "160da0facd0654e8",
+      "title": "Buying a Maruti? Get ready to pay ₹30,000 more",
+      "link": "https://economictimes.indiatimes.com/industry/auto/auto-news/maruti-suzuki-to-hike-prices-of-select-car-models-by-up-to-30000-from-january-2027/articleshow/136759681.cms",
+      "summary": "",
+      "pub": "15 Dec 18:21 IST",
+      "pub_dt": "2026-12-15T12:51:29+00:00",
+      "sectors": [
+        "Autos"
+      ],
+      "stocks": [
+        "Maruti Suzuki"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "Fifth price hike in 8 months demonstrates strong pricing power and supports near-term margin expansion despite input cost pressures. The ₹30,000 increase signals Maruti's ability to pass through costs to consumers, which should protect profitability in an inflationary environment and support earnings growth.",
+        "stocks": {
+          "Maruti Suzuki": "positive"
+        }
+      }
+    },
+    "7b01a58aec684342": {
+      "id": "7b01a58aec684342",
+      "title": "5 overseas bowlers who could attract big bids in Goa",
+      "link": "https://economictimes.indiatimes.com/news/sports/cricket/ipl-2027-auction-five-overseas-bowlers-who-could-attract-big-bids-in-goa/articleshow/136767858.cms",
+      "summary": "",
+      "pub": "15 Dec 23:14 IST",
+      "pub_dt": "2026-12-15T17:44:39+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Sports/entertainment news with no direct linkage to equity market fundamentals or specific stock performance.",
+        "stocks": {}
+      }
+    },
+    "6efa77a6afd215a9": {
+      "id": "6efa77a6afd215a9",
+      "title": "Railways runs 22 special trains amid IndiGo crisis",
+      "link": "https://economictimes.indiatimes.com/industry/transportation/railways/indian-railways-to-operate-22-special-train-trips-between-dec-14-18-amid-indigo-flight-cancellations/articleshow/136767100.cms",
+      "summary": "",
+      "pub": "15 Dec 22:52 IST",
+      "pub_dt": "2026-12-15T17:22:56+00:00",
+      "sectors": [
+        "IT",
+        "Industrials",
+        "Telecoms"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Railway operational response to airline disruption; lacks direct impact on the tagged sectors' earnings, margins, or competitive dynamics.",
+        "stocks": {}
+      }
+    },
+    "6e7e61dd8a2ba53f": {
+      "id": "6e7e61dd8a2ba53f",
+      "title": "India Inc has cash, but growth remains a puzzle",
+      "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/balance-sheets-turn-the-corner-now-comes-india-incs-next-big-test-corporate-capex-private-investment-rd-q2-earnings/articleshow/136748512.cms",
+      "summary": "",
+      "pub": "15 Dec 11:59 IST",
+      "pub_dt": "2026-12-15T06:29:22+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Macro-level commentary on corporate cash balances and growth challenges without stock-specific catalysts or quantifiable impact on valuations.",
+        "stocks": {}
+      }
+    },
+    "10ca1bdac943cbb9": {
+      "id": "10ca1bdac943cbb9",
+      "title": "Is the US heading towards a 2008-like housing crisis?",
+      "link": "https://economictimes.indiatimes.com/news/international/world-news/us-housing-market-vs-2008-financial-crisis-are-rising-mortgage-defaults-and-falling-home-sales-warning-signs-of-another-crash/articleshow/136765234.cms",
+      "summary": "",
+      "pub": "15 Dec 21:52 IST",
+      "pub_dt": "2026-12-15T16:22:04+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "US housing market analysis with no direct relevance to Indian equity valuations or the Indian macroeconomic environment.",
+        "stocks": {}
+      }
+    },
+    "471a0f2038821cba": {
+      "id": "471a0f2038821cba",
+      "title": "Social Security: Who gets paid on December 16?",
+      "link": "https://economictimes.indiatimes.com/world/money/social-security-december-16-2026-payment-wednesday-who-gets-paid-3-6-percent-cola-increase-january-2027-benefit-amount-eligibility-payment-schedule/articleshow/136759465.cms",
+      "summary": "",
+      "pub": "15 Dec 21:39 IST",
+      "pub_dt": "2026-12-15T16:09:31+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "US-centric social security news with no bearing on Indian domestic equities or sector fundamentals.",
+        "stocks": {}
+      }
+    },
+    "2b6d6e5e7f667b22": {
+      "id": "2b6d6e5e7f667b22",
+      "title": "Svatantra Microfin raises Rs 631 crore from anchor investors; IFC, SBI MF among buyers",
+      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/svatantra-microfin-raises-rs-631-crore-from-anchor-investors-ifc-sbi-mf-among-buyers/articleshow/136768235.cms",
+      "summary": "Ananya Birla-founded Svatantra Microfin has raised Rs 630.87 crore from anchor investors ahead of its IPO, which opens for public subscription on Wednesday. The microfinance lender allotted 5.74 crore equity shares to anchor investors at Rs 110 apiece, the upper end of the IPO price band, across 38 allocations.The anchor book attracted several prominent domestic and international institutional inv",
+      "pub": "15 Dec 23:29 IST",
+      "pub_dt": "2026-12-15T17:59:13+00:00",
+      "sectors": [
+        "Autos",
+        "Banking",
+        "E-Commerce",
+        "IT"
+      ],
+      "stocks": [
+        "SBI"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "SBI Mutual Fund's anchor investment in Svatantra Microfin IPO is a capital allocation decision with minimal direct impact on SBI's core earnings or financial performance. Recent history shows SBI under margin pressure from MCLR hikes and rising deposit costs.",
+        "stocks": {
+          "SBI": "neutral"
+        }
+      }
+    },
+    "39867ecb1a09181c": {
+      "id": "39867ecb1a09181c",
+      "title": "Upcoming IPO: All about Anjali Labtech public issue launch, important dates, price band and other key details",
+      "link": "https://www.livemint.com/market/ipo/upcoming-ipo-all-about-anjali-labtech-public-issue-launch-important-dates-price-band-and-other-key-details-11797356812624.html",
+      "summary": "Surat-based lab-grown diamond manufacturer aims to raise  ₹1,100 crore; fresh issue of  ₹925 crore and OFS of  ₹175 crore",
+      "pub": "15 Dec 23:36 IST",
+      "pub_dt": "2026-12-15T18:06:28+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "IPO announcement for lab-grown diamond manufacturer with no stock-specific tagged entities and no immediate impact on equity valuations.",
+        "stocks": {}
+      }
+    },
+    "216a9854cb28b41a": {
+      "id": "216a9854cb28b41a",
+      "title": "Dhanlaxmi Bank shares in focus as CEO Ajith Kumar to step down in June 2027; stock rebounds over 110% from March lows",
+      "link": "https://www.livemint.com/market/stock-market-news/dhanlaxmi-bank-shares-in-focus-as-ceo-ajith-kumar-to-step-down-in-june-2027-stock-rebounds-over-110-from-march-lows-11797355297528.html",
+      "summary": "Dhanlaxmi Bank CEO Ajith Kumar K K will step down when his term ends on June 19, 2027, and will not seek reappointment. The bank will identify a successor. Shares have risen 111% from their March low, while quarterly profit more than doubled and asset quality improved.",
+      "pub": "15 Dec 23:15 IST",
+      "pub_dt": "2026-12-15T17:45:37+00:00",
+      "sectors": [
+        "Banking"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "CEO succession clarity removes uncertainty overhang; fundamentals already improving with profit doubling and asset quality gains, suggesting new leadership can build on this momentum. 111% rebound from March lows indicates market has already priced in recovery, but stable guidance provides earnings visibility.",
+        "stocks": {}
+      }
+    },
+    "a0e64ac525217f7c": {
+      "id": "a0e64ac525217f7c",
+      "title": "Oracle shares climb 11% after Q2 earnings beat estimates; cloud revenue jumps 80% to $14.3 billion",
+      "link": "https://www.livemint.com/market/stock-market-news/oracle-shares-climb-11-after-q2-earnings-beat-estimates-cloud-revenue-jumps-80-to-14-3-billion-11797351567612.html",
+      "summary": "Oracle shares rose about 11% after the company beat quarterly earnings and revenue estimates and issued strong guidance. Cloud infrastructure revenue more than doubled to $10 billion, while future contracted revenue reached $638 billion.",
+      "pub": "15 Dec 22:07 IST",
+      "pub_dt": "2026-12-15T16:37:51+00:00",
+      "sectors": [
+        "Autos",
+        "IT",
+        "Industrials"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "Oracle's 80% cloud revenue growth and doubled infrastructure revenue ($10B) with $638B future contracted revenue demonstrates strong secular demand tailwinds and pricing power. This directly expands earnings visibility and justifies premium cloud valuation multiple.",
+        "stocks": {}
+      }
+    },
+    "69dc1121fd4c336c": {
+      "id": "69dc1121fd4c336c",
+      "title": "India, EU to formally sign FTA in Brussels on 16 December",
+      "link": "https://www.livemint.com/economy/india-eu-formally-sign-fta-brussels-16-december-11797347646733.html",
+      "summary": "The India-EU free trade agreement, due to be formally signed in Brussels, would connect markets of about 2 billion people. It promises zero-duty access for many Indian exports, particularly labour-intensive goods.",
+      "pub": "15 Dec 22:34 IST",
+      "pub_dt": "2026-12-15T17:04:13+00:00",
+      "sectors": [
+        "Materials",
+        "Telecoms"
+      ],
+      "stocks": [
+        "ACC"
+      ],
+      "macro": true,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "India-EU FTA with zero-duty access on labour-intensive goods directly benefits ACC's export competitiveness in materials and cement segments. Recent trend shows trade deals (India-US, India-Canada) have been positive catalysts for Indian exporters; this continues that pattern and improves ACC's margin profile on exports.",
+        "stocks": {
+          "ACC": "positive"
+        }
+      }
+    },
+    "f6c60fc003d7eeb8": {
+      "id": "f6c60fc003d7eeb8",
+      "title": "Stonebridge Targets C$1 Billion for Infrastructure Debt Fund",
+      "link": "https://www.livemint.com/companies/stonebridge-targets-c-1-billion-for-infrastructure-debt-fund-11797359811971.html",
+      "summary": "Stonebridge Financial Corp. is targeting C$1 billion ($693 million) in commitments for its latest infrastructure debt strategy after raising C$173 million for the first close.",
+      "pub": "16 Dec 00:06 IST",
+      "pub_dt": "2026-12-15T18:36:51+00:00",
+      "sectors": [
+        "IT",
+        "Industrials"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Infrastructure debt fundraising is a macro financial market development with no direct earnings impact on listed Indian equities. The deal structure and vehicle performance are relevant to institutional investors but lack direct linkage to operating company fundamentals.",
+        "stocks": {}
+      }
+    },
+    "59e35e8693cf175a": {
+      "id": "59e35e8693cf175a",
+      "title": "Principal Financial restores systems after nearly two-week cyber disruption",
+      "link": "https://www.livemint.com/companies/principal-financial-restores-systems-after-nearly-two-week-cyber-disruption-11797359497421.html",
+      "summary": "PRINCIPAL-FINANCIAL-OUTAGE:Principal Financial restores systems after nearly two-week cyber disruption",
+      "pub": "16 Dec 00:01 IST",
+      "pub_dt": "2026-12-15T18:31:37+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Two-week cyber disruption at Principal Financial creates operational risk, potential regulatory scrutiny, and customer trust concerns that could impact retention and new business acquisition. Direct hit to service delivery and near-term revenue continuity.",
+        "stocks": {}
+      }
+    },
+    "8795970656487ca5": {
+      "id": "8795970656487ca5",
+      "title": "Cognizant's large Rabobank deal comes with a twist",
+      "link": "https://www.livemint.com/companies/cognizant-rabobank-deal-mortgage-dutch-it-services-11797345860784.html",
+      "summary": "Cognizant’s estimated $750 million deal with Dutch lender Rabobank goes beyond traditional IT outsourcing. By acquiring a software platform and bringing its client on board as an investor, the firm is building a new business that could serve other mortgage players across Europe.",
+      "pub": "15 Dec 23:18 IST",
+      "pub_dt": "2026-12-15T17:48:29+00:00",
+      "sectors": [
+        "Banking",
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "Cognizant's $750M Rabobank deal with software platform acquisition and client co-investment creates recurring revenue stream and new business expansion opportunity beyond traditional outsourcing. This signals higher-margin services mix and diversified revenue model that supports earnings growth acceleration.",
+        "stocks": {}
+      }
+    },
+    "fbcaf96b38491cc6": {
+      "id": "fbcaf96b38491cc6",
+      "title": "Who is Sterling Anderson? Meet the former Tesla executive named General Motors' new president",
+      "link": "https://www.livemint.com/companies/news/who-is-sterling-anderson-meet-the-former-tesla-executive-named-general-motors-new-president-11797355179292.html",
+      "summary": "Who is Sterling Anderson, the executive emerging as a potential successor to GM CEO Mary Barra? Here's what to know about his career and new role.",
+      "pub": "15 Dec 23:00 IST",
+      "pub_dt": "2026-12-15T17:30:08+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Executive appointment/succession news without specific operational or strategic policy changes has no direct earnings impact. Potential relevance only if Sterling Anderson signals strategic shift in EV/autonomy priorities at GM.",
+        "stocks": {}
+      }
+    },
+    "045e9c9b7df67c00": {
+      "id": "045e9c9b7df67c00",
+      "title": "Nykaa parent buys Deepika Padukone’s skincare brand 82°E for  ₹40.4 crore",
+      "link": "https://www.livemint.com/companies/nykaa-parent-buys-deepika-padukone-s-skincare-brand-82-e-for-40-4-crore-11797352087895.html",
+      "summary": "FSN E-Commerce Ventures' latest acquisition adds to its portfolio of premium homegrown beauty brands.",
+      "pub": "15 Dec 22:50 IST",
+      "pub_dt": "2026-12-15T17:20:47+00:00",
+      "sectors": [
+        "E-Commerce"
+      ],
+      "stocks": [
+        "Nykaa"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "₹40.4 crore acquisition of Deepika Padukone's 82°E skincare brand strengthens Nykaa's premium beauty portfolio and deepens celebrity-backed brand moat. This M&A adds high-growth, high-margin categories and leverages existing distribution, supporting FSN's GMV and profitability expansion in beauty vertical.",
+        "stocks": {
+          "Nykaa": "positive"
+        }
+      }
+    },
+    "cb948c427158a271": {
+      "id": "cb948c427158a271",
+      "title": "Delhi HC sends Red Bull’s FSSAI challenge to Maharashtra",
+      "link": "https://www.livemint.com/companies/delhi-hc-sends-red-bull-s-fssai-challenge-to-maharashtra-11797348995224.html",
+      "summary": "A bench of Justice Amit Mahajan said the fresh notice was issued by the FSSAI’s Mumbai regional office and the subsequent proceedings were also centred in the city.",
+      "pub": "15 Dec 22:17 IST",
+      "pub_dt": "2026-12-15T16:47:59+00:00",
+      "sectors": [
+        "IT",
+        "Industrials"
+      ],
+      "stocks": [
+        "HAL"
+      ],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Delhi HC's procedural ruling on Red Bull's FSSAI challenge has no direct impact on HAL's core defense/aerospace business, earnings, or margins. This is a regulatory matter for a beverage company unrelated to HAL's operations or competitive positioning.",
+        "stocks": {
+          "HAL": "neutral"
+        }
+      }
     }
   }
 }
