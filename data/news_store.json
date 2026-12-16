@@ -585638,6 +585638,336 @@
         "reasoning": "Production pauses at 9 major assembly plants indicate demand weakness in North America and inventory management challenges for Stellantis. This suggests slowing automotive demand, margin pressure from production inefficiencies, and potential earnings headwinds in a key market.",
         "stocks": {}
       }
+    },
+    "5db83274fc396a8d": {
+      "id": "5db83274fc396a8d",
+      "title": "Warren Buffett’s will explained: Who gets what from legendary investor’s fortune?",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/warren-buffetts-will-explained-who-gets-what-from-legendary-investors-fortune/slideshow/136788152.cms",
+      "summary": "",
+      "pub": "16 Dec 16:22 IST",
+      "pub_dt": "2026-12-16T10:52:01+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Warren Buffett's estate planning has no direct impact on Indian equity markets or the IT sector. This is a US-centric wealth succession story with no earnings, valuation, or competitive implications for Indian stocks.",
+        "stocks": {}
+      }
+    },
+    "ceb8d634d9199e28": {
+      "id": "ceb8d634d9199e28",
+      "title": "Welspun, Avalon among 7 stocks with highest US exposure. Motilal Oswal sees trade deal opportunity",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/welspun-avalon-among-7-stocks-with-highest-us-exposure-motilal-oswal-sees-trade-deal-opportunity/slideshow/136785725.cms",
+      "summary": "Motilal Oswal identifies seven stocks, including Welspun Living, Avalon Technologies and LT Foods, that could benefit from improved tariff competitiveness and better US market access under the India-US trade deal.",
+      "pub": "16 Dec 15:22 IST",
+      "pub_dt": "2026-12-16T09:52:53+00:00",
+      "sectors": [
+        "Autos",
+        "Industrials",
+        "Materials"
+      ],
+      "stocks": [
+        "ACC",
+        "L&T"
+      ],
+      "macro": true,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "India-US trade deal provides tariff competitiveness and market access benefits for export-exposed industrials like L&T. Recent history shows consistent positive sentiment around trade deals improving margins and export competitiveness, though ACC faces near-term technical weakness offset by medium-term structural tailwinds from improved US market access.",
+        "stocks": {
+          "ACC": "positive",
+          "L&T": "positive"
+        }
+      }
+    },
+    "74c0d07d972bbc3d": {
+      "id": "74c0d07d972bbc3d",
+      "title": "Stock Market Highlights: Sensex tanks 922 pts post CAS, Nifty below 25,700; bank, auto stocks among top drags",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-maruti-share-price-16-december-2026/liveblog/136775058.cms",
+      "summary": "",
+      "pub": "16 Dec 07:03 IST",
+      "pub_dt": "2026-12-16T01:33:07+00:00",
+      "sectors": [
+        "Banking",
+        "Industrials"
+      ],
+      "stocks": [
+        "BEL"
+      ],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Market-wide selloff with Sensex down 922 points and Nifty below 25,700 creates near-term headwinds. BEL's recent history shows conflicting signals—strong fundamentals (26% H1 revenue growth, ₹68,717cr order backlog) are offset by technical breakdown below 200-DMA and valuation concerns (trading above 10-year average P/E), signaling momentum reversal amid broader market weakness.",
+        "stocks": {
+          "BEL": "negative"
+        }
+      }
+    },
+    "4f06e3b267fc5dae": {
+      "id": "4f06e3b267fc5dae",
+      "title": "India opens to free trade with developed world in historic policy pivot",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-opens-to-free-trade-with-developed-world-in-historic-policy-pivot/articleshow/136785898.cms",
+      "summary": "India has moved closer to trade agreements with the US, Canada and the European Union within days, accelerating a broader shift away from decades of protectionism towards deeper integration with developed economies. The deals could initially raise imports and expose domestic firms to tougher competition, but New Delhi is betting that better access to high-income markets will lift exports, investme",
+      "pub": "16 Dec 15:38 IST",
+      "pub_dt": "2026-12-16T10:08:14+00:00",
+      "sectors": [
+        "Autos",
+        "IT",
+        "Materials",
+        "Telecoms"
+      ],
+      "stocks": [
+        "ACC"
+      ],
+      "macro": true,
+      "sentiment": {
+        "overall": "mixed",
+        "reasoning": "Free trade agreements with developed economies provide long-term structural benefits for export-exposed materials/industrials firms like ACC through improved tariff access and market share gains. However, near-term headwinds include increased import competition and ACC's current technical weakness (below VWAP and 200-DMA), creating a mixed outlook where structural tailwinds conflict with cyclical weakness.",
+        "stocks": {
+          "ACC": "mixed"
+        }
+      }
+    },
+    "91563992d8e294f4": {
+      "id": "91563992d8e294f4",
+      "title": "Sonny Baker becomes IPL's second-costliest buy",
+      "link": "https://economictimes.indiatimes.com/news/sports/cricket/ipl-2027-auction-delhi-capitals-buy-sonny-baker-for-rs-24-crore-make-england-pacer-second-highest-buy-of-the-day/articleshow/136787152.cms",
+      "summary": "",
+      "pub": "16 Dec 16:20 IST",
+      "pub_dt": "2026-12-16T10:50:23+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "IPL player auction pricing has no direct impact on equity markets or corporate earnings. This is sports entertainment news with no relevance to stock valuations, sectoral dynamics, or financial performance.",
+        "stocks": {}
+      }
+    },
+    "723cf2b7fe660b2e": {
+      "id": "723cf2b7fe660b2e",
+      "title": "Police question CJP's Dipke for October 2 protest",
+      "link": "https://economictimes.indiatimes.com/news/politics-and-nation/cjp-founder-abhijeet-dipke-questioned-over-oct-2-protest-at-mumbais-shivaji-park-criticises-fadnavis-rs-2000-farmer-aid/articleshow/136783863.cms",
+      "summary": "",
+      "pub": "16 Dec 14:32 IST",
+      "pub_dt": "2026-12-16T09:02:22+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Police questioning of a protest participant is a law-and-order issue with no direct implications for equity valuations, corporate earnings, or sectoral dynamics.",
+        "stocks": {}
+      }
+    },
+    "0cb4f5a626a1c3af": {
+      "id": "0cb4f5a626a1c3af",
+      "title": "Four foes attack bulls as Sensex slumps 922 points",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/why-is-market-falling-today-sensex-tumbles-over-700-points-nifty-below-25750-4-key-factors-driving-d-st-losses/articleshow/136777449.cms",
+      "summary": "",
+      "pub": "16 Dec 09:59 IST",
+      "pub_dt": "2026-12-16T04:29:49+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Sensex slump of 922 points reflects broad-based market selloff driven by macro headwinds (Fed rate hike expectations, IT weakness). This creates near-term negative sentiment across equities and reduces appetite for cyclical sectors despite underlying fundamentals.",
+        "stocks": {}
+      }
+    },
+    "bd127cd24c09ec46": {
+      "id": "bd127cd24c09ec46",
+      "title": "RCB squad 2027: Check full list of players bought",
+      "link": "https://economictimes.indiatimes.com/news/sports/cricket/royal-challengers-bengaluru-squad-ipl-auction-2027-rcb-buy-shahrukh-khan-manvanth-kumar-and-pratyush-kumar/articleshow/136785632.cms",
+      "summary": "",
+      "pub": "16 Dec 15:36 IST",
+      "pub_dt": "2026-12-16T10:06:42+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "RCB squad composition for IPL 2027 is sports entertainment news with no connection to corporate earnings, valuations, or sectoral performance in Indian equity markets.",
+        "stocks": {}
+      }
+    },
+    "4d1b7548b70855f2": {
+      "id": "4d1b7548b70855f2",
+      "title": "Father quit work; Siddharth Joon bags Rs 19.75 crore",
+      "link": "https://economictimes.indiatimes.com/news/new-updates/his-father-quit-his-work-to-make-him-a-cricketer-now-siddharth-joon-has-landed-a-19-75-crore-ipl-deal-to-play-for-lsg/articleshow/136785826.cms",
+      "summary": "",
+      "pub": "16 Dec 15:44 IST",
+      "pub_dt": "2026-12-16T10:14:54+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Personal entrepreneurial achievement with no direct impact on listed company earnings, margins, or valuation. This is a sector-agnostic founder story with no specific stock linkage.",
+        "stocks": {}
+      }
+    },
+    "00dba88db75dd186": {
+      "id": "00dba88db75dd186",
+      "title": "Maruti taps BPCL for car servicing",
+      "link": "https://economictimes.indiatimes.com/industry/auto/auto-news/maruti-suzuki-taps-bpcl-network-to-bring-car-servicing-closer-to-customers/articleshow/136786938.cms",
+      "summary": "Maruti Suzuki India and Bharat Petroleum Corporation Limited (BPCL) have signed an agreement to set up Maruti Suzuki vehicle service touchpoints at select BPCL fuel outlets across India.The companies said the partnership aims to bring after-sales support closer to vehicle owners. Maruti Suzuki currently has about 6,200 service touchpoints across nearly 3,100 cities and towns.Maruti Suzuki Managing",
+      "pub": "16 Dec 16:08 IST",
+      "pub_dt": "2026-12-16T10:38:05+00:00",
+      "sectors": [
+        "Autos",
+        "IT",
+        "Telecoms"
+      ],
+      "stocks": [
+        "Maruti Suzuki"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "Maruti's partnership with BPCL to expand service touchpoints directly strengthens after-sales revenue streams and customer convenience, supporting long-term market share and recurring revenue. This complements recent pricing power demonstrated by five price hikes in 8 months, positioning margins favorably despite near-term backlog challenges.",
+        "stocks": {
+          "Maruti Suzuki": "positive"
+        }
+      }
+    },
+    "f014b389cafe0a3a": {
+      "id": "f014b389cafe0a3a",
+      "title": "Nvidia shares down 45% since affair row! How Jensen Huang's new revelations, China chip halt will impact shares' future?",
+      "link": "https://www.livemint.com/market/stock-market-news/nvidia-shares-down-45-since-affair-row-how-jensen-huangs-new-revelations-china-chip-halt-will-impact-shares-future-11797415264241.html",
+      "summary": "Nvidia faces a fresh double blow as CEO Jensen Huang's latest affair revelations raise leadership concerns, while the suspension of key AI chip shipments threatens its China business. With the stock already down 45 per cent, could these developments trigger another round of selling?",
+      "pub": "16 Dec 16:57 IST",
+      "pub_dt": "2026-12-16T11:27:36+00:00",
+      "sectors": [
+        "Autos",
+        "IT",
+        "Industrials"
+      ],
+      "stocks": [
+        "HAL",
+        "L&T"
+      ],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "While the headline references Nvidia's 45% decline and China chip halt, the tagged stocks (HAL, L&T) have no direct exposure to Nvidia's AI chip business or governance issues. Recent history shows L&T benefited from India-US trade deal momentum, but this article lacks specificity on how HAL/L&T are impacted by Nvidia's troubles.",
+        "stocks": {
+          "HAL": "neutral",
+          "L&T": "neutral"
+        }
+      }
+    },
+    "0053b46104b5a77a": {
+      "id": "0053b46104b5a77a",
+      "title": "HDFC Bank, SBI emerge as top mutual fund value gainers in November; Bajaj Auto, ONGC lag | Check full list",
+      "link": "https://www.livemint.com/market/stock-market-news/hdfc-bank-sbi-emerge-as-top-mutual-fund-value-gainers-in-november-bajaj-auto-ongc-lag-check-full-list-11797415544442.html",
+      "summary": "Banking stocks led mutual funds’ portfolio value gains in November 2026, with HDFC Bank, ICICI Bank and SBI among the biggest contributors. APL Apollo Tubes and Bajaj Auto were among the steepest decliners. Industry AUM rose 6.6% to  ₹88.9 lakh crore, while net equity inflows fell to a 42-month low",
+      "pub": "16 Dec 16:29 IST",
+      "pub_dt": "2026-12-16T10:59:46+00:00",
+      "sectors": [
+        "Autos",
+        "Banking",
+        "IT",
+        "Materials"
+      ],
+      "stocks": [
+        "APL Apollo",
+        "Bajaj Auto",
+        "HDFC Bank",
+        "ICICI Bank",
+        "SBI"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "mixed",
+        "reasoning": "Banking stocks (HDFC Bank, ICICI Bank, SBI) demonstrated strong mutual fund inflows in November as portfolio value gainers, signaling institutional confidence; however, recent rate hike actions (SBI MCLR hike, FD rate increases) are compressing net interest margins for FY27-28. Bajaj Auto and APL Apollo as portfolio decliners face headwinds despite Kotak's recent earnings upgrade for Bajaj Auto, suggesting mixed near-term momentum.",
+        "stocks": {
+          "APL Apollo": "negative",
+          "Bajaj Auto": "mixed",
+          "HDFC Bank": "positive",
+          "ICICI Bank": "positive",
+          "SBI": "mixed"
+        }
+      }
+    },
+    "8d113d2ad88e2c94": {
+      "id": "8d113d2ad88e2c94",
+      "title": "India is world's costliest market for index futures trading; costs 265 times US, 12 times China: Report",
+      "link": "https://www.livemint.com/market/stock-market-news/india-is-worlds-costliest-market-for-index-futures-trading-costs-265-times-us-12-times-china-report-11797416324752.html",
+      "summary": "Higher costs aim to curb excessive trading but risk making India less attractive to low-margin trading firms.",
+      "pub": "16 Dec 16:17 IST",
+      "pub_dt": "2026-12-16T10:47:14+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Policy-level discussion of high derivatives trading costs relative to global peers is a regulatory/market structure issue. While it may dampen low-margin trading firm participation, it has no direct near-term impact on listed company earnings or valuations. This is a structural market commentary without specific stock implications.",
+        "stocks": {}
+      }
+    },
+    "3383fa3259f7ade5": {
+      "id": "3383fa3259f7ade5",
+      "title": "Tata Motors PV shares in focus as company to invest  ₹4,000 crore in new plant; stock down 30% in 2026",
+      "link": "https://www.livemint.com/market/tata-motors-pv-shares-in-focus-as-company-to-invest-rs-4-000-crore-in-new-plant-stock-down-30-in-2026-11797416100664.html",
+      "summary": "Tata Motors Passenger Vehicles signed an MoU with Gujarat to invest about  ₹4,000 crore in a new vehicle plant at Sanand, expected to begin operations in 2028. The project supports plans to raise annual capacity to 1.3 million vehicles by FY31.",
+      "pub": "16 Dec 16:07 IST",
+      "pub_dt": "2026-12-16T10:37:49+00:00",
+      "sectors": [
+        "Autos",
+        "IT"
+      ],
+      "stocks": [
+        "Tata Motors"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "Tata Motors' ₹4,000 crore capex investment in Sanand plant with 2028 operational target directly supports capacity expansion to 1.3M vehicles by FY31, addressing current production constraints and supporting long-term revenue growth. This reverses the 30% stock decline in 2026 by demonstrating management commitment to growth, though near-term earnings dilution from capex is a caveat.",
+        "stocks": {
+          "Tata Motors": "positive"
+        }
+      }
+    },
+    "e0f0b31391d05d17": {
+      "id": "e0f0b31391d05d17",
+      "title": "Gold, silver prices today: MCX gold rate in India at  ₹1.26 lakh, silver near  ₹1.49 lakh | Is it a right time to buy?",
+      "link": "https://www.livemint.com/market/commodities/gold-silver-prices-today-mcx-gold-rate-in-india-at-rs-1-26-lakh-silver-near-rs-1-49-lakh-is-it-a-right-time-to-buy-11797392152058.html",
+      "summary": "Gold, silver rates today, 16 December: Gold and silver prices today opened with downside gap on MCX",
+      "pub": "16 Dec 16:01 IST",
+      "pub_dt": "2026-12-16T10:31:54+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Commodity price movements for gold and silver are macro-driven and lack direct linkage to listed equities' operational earnings or valuations. This is a consumer/investor allocation decision article with no specific stock impact.",
+        "stocks": {}
+      }
+    },
+    "db789104471df810": {
+      "id": "db789104471df810",
+      "title": "Why Jefferies is bullish on Max Healthcare's plan to double bed capacity, recommends 'Buy' rating - target price",
+      "link": "https://www.livemint.com/market/stock-market-news/why-jefferies-is-bullish-on-max-healthcares-plan-to-double-bed-capacity-recommends-buy-rating-target-price-11797414796108.html",
+      "summary": "Jefferies is bullish on Max Healthcare's expansion plan. Notably, the hospital aims to increase bed capacity to 14,000 by FY32 from around 6,000 currently. The brokerage has recommended buy rating on Max Healthcare stock and sees nearly 10 per cent upside.&amp;nbsp;",
+      "pub": "16 Dec 15:37 IST",
+      "pub_dt": "2026-12-16T10:07:21+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Analyst bullish call on Max Healthcare's bed capacity doubling (6,000 to 14,000 by FY32) reflects strong expansion strategy; however, no specific stock tag is provided, making this a sector-level healthcare commentary without quantified valuation or near-term earnings impact metrics.",
+        "stocks": {}
+      }
     }
   }
 }
