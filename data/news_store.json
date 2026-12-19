@@ -594882,6 +594882,615 @@
           "ACC": "neutral"
         }
       }
+    },
+    "0753b6290bd9320c": {
+      "id": "0753b6290bd9320c",
+      "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
+      "summary": "U.S. stocks rose Friday, extending weekly gains as technology shares recovered. The Nasdaq gained 7.7% in three sessions, while semiconductor stocks climbed more than 15% on renewed buying. Micron fell despite earnings topping estimates, citing export controls, weakness in China and tighter data-centre regulations. Japan’s rate hike strengthened the yen; the dollar advanced against currencies. Tre",
+      "pub": "19 Dec 09:43 IST",
+      "pub_dt": "2026-12-19T04:13:14+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "mixed",
+        "reasoning": "Global tech sector recovery (Nasdaq +7.7%, semis +15%) provides positive sentiment for Indian IT stocks, but Micron's warning on China weakness, export controls, and data-centre regulation tightening signals structural headwinds that could impact Indian IT service providers' client spending and margin environment.",
+        "stocks": {}
+      }
+    },
+    "f598220acb0876a6": {
+      "id": "f598220acb0876a6",
+      "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary/articleshow/136868443.cms",
+      "summary": "Gold prices slid on Friday, extending their weekly decline as a stronger dollar and rising Treasury yields weighed on bullion. Spot gold dropped 1%, and futures also closed lower amid expectations of higher interest rates. Fed officials remained divided on inflation and rate policy, while traders priced in an 85% chance of a January hike. Holiday-season Asian demand stayed muted; silver fell, but ",
+      "pub": "19 Dec 09:39 IST",
+      "pub_dt": "2026-12-19T04:09:38+00:00",
+      "sectors": [
+        "Banking",
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Stronger dollar, rising Treasury yields, and 85% probability of January Fed hike create headwinds for emerging markets including India through capital outflows and rupee depreciation, compressing valuations and increasing borrowing costs for corporates; gold's weakness also signals risk-off sentiment.",
+        "stocks": {}
+      }
+    },
+    "cd07541554166c9f": {
+      "id": "cd07541554166c9f",
+      "title": "Wall Street Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/articleshow/136868072.cms",
+      "summary": "Investors are looking to Wednesday’s inflation report for signals about Federal Reserve policy and the outlook for rates in 2027. The S&amp;P 500 advanced this week after volatile sessions, though it remains 6% below its October high. Concerns over AI infrastructure costs, unclear returns and rising financing needs persist, while a potentially 3.3% core PCE reading and thin Christmas trading could",
+      "pub": "19 Dec 09:12 IST",
+      "pub_dt": "2026-12-19T03:42:49+00:00",
+      "sectors": [
+        "IT",
+        "Industrials"
+      ],
+      "stocks": [
+        "BEL"
+      ],
+      "macro": true,
+      "sentiment": {
+        "overall": "mixed",
+        "reasoning": "BEL's recent technicals show breakdown below 200-DMA and VWAP weakness, conflicting with positive macro tailwinds from India-Belgium defence cooperation and US-India trade deals; inflation data (Wednesday) will be crucial for rate outlook in 2027, affecting discount rates and defence capex cycles.",
+        "stocks": {
+          "BEL": "mixed"
+        }
+      }
+    },
+    "084f0993c4c35912": {
+      "id": "084f0993c4c35912",
+      "title": "An unlikely 'Cow' wants to milk SpiceJet's potential",
+      "link": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/laxmi-prasad-palaypu-led-cow-group-submits-acquisition-offer-for-spicejet/articleshow/136858153.cms",
+      "summary": "",
+      "pub": "18 Dec 22:01 IST",
+      "pub_dt": "2026-12-18T16:31:06+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Headline and summary are incomplete; insufficient information to assess SpiceJet's earnings, competitive position, or macro linkages.",
+        "stocks": {}
+      }
+    },
+    "ffd06b1b2f2ea262": {
+      "id": "ffd06b1b2f2ea262",
+      "title": "France braces for another weekend of unrest",
+      "link": "https://economictimes.indiatimes.com/news/international/world-news/france-deploys-70000-officers-as-fresh-protests-raise-fears-of-christmas-shopping-disruption/articleshow/136868332.cms",
+      "summary": "",
+      "pub": "19 Dec 09:35 IST",
+      "pub_dt": "2026-12-19T04:05:37+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "French domestic civil unrest has no direct bearing on Indian equity markets or corporate earnings unless it escalates to impact European demand or geopolitical risk premiums.",
+        "stocks": {}
+      }
+    },
+    "713840f1a8cad454": {
+      "id": "713840f1a8cad454",
+      "title": "Japan on alert for major quake after 7.4 tremor",
+      "link": "https://economictimes.indiatimes.com/news/international/world-news/japan-warns-of-possible-major-earthquake-after-magnitude-7-4-quake-off-hokkaido/articleshow/136868195.cms",
+      "summary": "",
+      "pub": "19 Dec 09:22 IST",
+      "pub_dt": "2026-12-19T03:52:02+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Japan's earthquake alert does not directly impact Indian listed companies unless it disrupts supply chains or global risk sentiment; macro impact on India equity valuations would be minimal.",
+        "stocks": {}
+      }
+    },
+    "112b67d7cb2e00d0": {
+      "id": "112b67d7cb2e00d0",
+      "title": "Carney sees US tariff deal in sight, but not signed",
+      "link": "https://economictimes.indiatimes.com/news/international/world-news/almost-there-but-not-yet-carney-keeps-us-tariff-deal-within-reach-but-not-in-the-bag/articleshow/136867739.cms",
+      "summary": "",
+      "pub": "19 Dec 09:08 IST",
+      "pub_dt": "2026-12-19T03:38:29+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "US-China tariff deal prospects signal potential de-escalation of trade tensions, which could benefit Indian exporters long-term, but 'not signed' status keeps outcome uncertain and limits near-term earnings impact.",
+        "stocks": {}
+      }
+    },
+    "b8c8bfb81cb7b064": {
+      "id": "b8c8bfb81cb7b064",
+      "title": "Can’t collect toll if NH unfinished, broken: SC",
+      "link": "https://economictimes.indiatimes.com/industry/transportation/roadways/nhai-cant-charge-motorists-full-toll-if-roads-are-unfit-for-travel-supreme-court-upholds-80-fee-cut-at-two-highway-plazas/articleshow/136868087.cms",
+      "summary": "",
+      "pub": "19 Dec 09:24 IST",
+      "pub_dt": "2026-12-19T03:54:19+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Supreme Court ruling that toll cannot be collected on incomplete/broken national highways directly constrains revenue recognition and cash flow for highway concessionaires and infrastructure operators; impacts IRR on toll projects and may force capex write-downs or concession renegotiations.",
+        "stocks": {}
+      }
+    },
+    "1cef5c8ce3d6e32f": {
+      "id": "1cef5c8ce3d6e32f",
+      "title": "Trump's Harvard ban appeal hits expiry-date hurdle",
+      "link": "https://economictimes.indiatimes.com/nri/latest-updates/us-court-deals-trump-fresh-setback-in-harvard-student-ban-case-in-win-for-foreign-students/articleshow/136867703.cms",
+      "summary": "",
+      "pub": "19 Dec 08:52 IST",
+      "pub_dt": "2026-12-19T03:22:23+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Trump's Harvard ban appeal expiry is a US higher education policy matter with no direct impact on Indian equity markets or specific stock valuations. This is a geopolitical/policy item with no earnings, margin, or competitive implications for Indian stocks.",
+        "stocks": {}
+      }
+    },
+    "bbaa789854ca7568": {
+      "id": "bbaa789854ca7568",
+      "title": "FAA imposes ground stop at LA airport over outage",
+      "link": "https://economictimes.indiatimes.com/news/international/world-news/faa-imposes-ground-stop-at-los-angeles-airport-over-radar-outage/articleshow/136867659.cms",
+      "summary": "",
+      "pub": "19 Dec 08:41 IST",
+      "pub_dt": "2026-12-19T03:11:28+00:00",
+      "sectors": [
+        "IT",
+        "Industrials"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "FAA ground stop at LA airport indicates IT system outages affecting aviation operations, which could expose Indian IT service providers (TCS, Infosys, Wipro) to client disruption risks and potential revenue impacts. However, without tagged stocks, sector-level impact remains diffuse and temporary operational disruption.",
+        "stocks": {}
+      }
+    },
+    "53df73bcceaa7456": {
+      "id": "53df73bcceaa7456",
+      "title": "North India braces for cold days &amp; dense fog",
+      "link": "https://economictimes.indiatimes.com/news/new-updates/weather-today-december-19-cold-day-conditions-in-delhi-up-punjab-haryana-and-himachal-pradesh-imd-forecasts-rain-in-kerala-himachal-and-jk/articleshow/136866844.cms",
+      "summary": "",
+      "pub": "19 Dec 07:27 IST",
+      "pub_dt": "2026-12-19T01:57:20+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Dense fog and cold weather in North India is a seasonal weather event with minimal direct impact on most equities. While it may marginally affect logistics and agricultural output short-term, the macro impact is immaterial and unquantifiable for valuation purposes.",
+        "stocks": {}
+      }
+    },
+    "558edf1b403dffce": {
+      "id": "558edf1b403dffce",
+      "title": "PIL challenging CM Kamal Yojana filed in HC",
+      "link": "https://economictimes.indiatimes.com/news/new-updates/cm-kamal-yojana-online-registration-website-rs-10000-first-instalment-yet-to-be-released-scheme-challenged-in-allahabad-high-court-what-applicants-should-know/articleshow/136867057.cms",
+      "summary": "",
+      "pub": "19 Dec 07:57 IST",
+      "pub_dt": "2026-12-19T02:27:49+00:00",
+      "sectors": [
+        "Industrials"
+      ],
+      "stocks": [
+        "HAL"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "PIL challenging CM Kamal Yojana creates legal/regulatory uncertainty for HAL's government contracting and procurement environment. HAL's recent positive sentiment from trade deals and disinvestment plans is now clouded by potential policy reversal risk, creating execution uncertainty for state-backed projects.",
+        "stocks": {
+          "HAL": "negative"
+        }
+      }
+    },
+    "cdc3b0df150d0b20": {
+      "id": "cdc3b0df150d0b20",
+      "title": "US to extend tariff refunds for smaller importers",
+      "link": "https://economictimes.indiatimes.com/world/business/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers/articleshow/136867528.cms",
+      "summary": "",
+      "pub": "19 Dec 08:30 IST",
+      "pub_dt": "2026-12-19T03:00:07+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "US tariff refund extension for smaller importers is a trade policy measure benefiting smaller US importers, not Indian exporters directly. This is a minor administrative relief with limited macro impact on Indian equity earnings or margins.",
+        "stocks": {}
+      }
+    },
+    "1558b5d6463efa54": {
+      "id": "1558b5d6463efa54",
+      "title": "Missed advance tax deadline? What to do",
+      "link": "https://economictimes.indiatimes.com/wealth/tax/missed-december-15-advance-tax-deadline-these-individuals-need-to-pay-1-interest-know-what-to-do/articleshow/136851554.cms",
+      "summary": "",
+      "pub": "19 Dec 07:00 IST",
+      "pub_dt": "2026-12-19T01:30:00+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Advance tax deadline guidance is routine tax administration communication with no impact on earnings, growth, or valuations. This is procedural/compliance guidance without stock-specific implications.",
+        "stocks": {}
+      }
+    },
+    "31cd4a6fb5574195": {
+      "id": "31cd4a6fb5574195",
+      "title": "Trump says he will meet Kim Jong Un next year",
+      "link": "https://economictimes.indiatimes.com/news/international/world-news/trump-says-hell-meet-next-year-with-kim-jong-un-while-threatening-to-pull-troops-from-south-korea/articleshow/136867408.cms",
+      "summary": "",
+      "pub": "19 Dec 08:19 IST",
+      "pub_dt": "2026-12-19T02:49:25+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Trump-Kim Jong Un meeting signals potential geopolitical de-escalation on Korean peninsula, reducing macro tail risk. However, impact on Indian equities is indirect and speculative; no direct earnings or sector-level implications warrant positive/negative classification.",
+        "stocks": {}
+      }
+    },
+    "b4c5d74fa324afaa": {
+      "id": "b4c5d74fa324afaa",
+      "title": "FD rate up to 8.5% for senior citizens",
+      "link": "https://economictimes.indiatimes.com/wealth/invest/fd-rate-up-to-8-5-for-senior-citizens-investing-for-five-years-know-the-list-of-banks/articleshow/136851047.cms",
+      "summary": "",
+      "pub": "19 Dec 07:00 IST",
+      "pub_dt": "2026-12-19T01:30:00+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "FD rate hike to 8.5% for senior citizens reflects RBI's accommodative stance and financial inclusion focus, marginally positive for retail savings but neutral for equity valuations. This impacts deposit competition for banks but does not alter earnings growth trajectories materially.",
+        "stocks": {}
+      }
+    },
+    "890913975ba40d26": {
+      "id": "890913975ba40d26",
+      "title": "'AI is going too fast': Google's Neel Nanda quits",
+      "link": "https://economictimes.indiatimes.com/news/international/business/second-google-engineer-neel-nanda-resigns-publicly-amid-ai-concerns/articleshow/136867084.cms",
+      "summary": "",
+      "pub": "19 Dec 07:48 IST",
+      "pub_dt": "2026-12-19T02:18:58+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "News about Google's AI safety researcher departure is a sector-level commentary on AI development pace concerns, not company-specific. No direct earnings, margin, or competitive impact on Indian IT stocks.",
+        "stocks": {}
+      }
+    },
+    "0b3a92abdd1723aa": {
+      "id": "0b3a92abdd1723aa",
+      "title": "8th CPC: What 10%-20% pay raise means for staff",
+      "link": "https://economictimes.indiatimes.com/wealth/save/jpmorgan-8th-pay-commission-salary-estimate-what-does-10-20-gross-salary-hike-mean-for-central-government-employees/articleshow/136819886.cms",
+      "summary": "",
+      "pub": "19 Dec 07:42 IST",
+      "pub_dt": "2026-12-19T02:12:57+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "8th CPC pay raise of 10%-20% for government staff increases operating costs for PSU IT companies and government-dependent contractors. This directly pressures margins and profitability for affected entities.",
+        "stocks": {}
+      }
+    },
+    "d98687b9298defaa": {
+      "id": "d98687b9298defaa",
+      "title": "CM Kamal Yojana: How to apply for Rs 20K assistance",
+      "link": "https://economictimes.indiatimes.com/wealth/save/up-cm-kamal-yojana-online-how-women-can-apply-for-rs-20000-financial-assistance-and-up-to-rs-10-lakh-business-loan/articleshow/136852948.cms",
+      "summary": "",
+      "pub": "19 Dec 07:38 IST",
+      "pub_dt": "2026-12-19T02:08:11+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "CM Kamal Yojana is a state-level social welfare scheme with no clear link to listed company earnings, margins, or growth. Impact is macro-level social policy without sector-specific business implications.",
+        "stocks": {}
+      }
+    },
+    "3ff797a78993118e": {
+      "id": "3ff797a78993118e",
+      "title": "Hapur fire: Blaze breaks out at cold storage unit",
+      "link": "https://economictimes.indiatimes.com/news/india/fire-breaks-out-at-defunct-cold-storage-facility-in-ups-hapur-nearby-residents-evacuated/articleshow/136866855.cms",
+      "summary": "",
+      "pub": "19 Dec 07:25 IST",
+      "pub_dt": "2026-12-19T01:55:13+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Cold storage facility fire is an isolated operational incident. Without tagged stocks or sector clarity, no systemic impact on listed companies can be assessed.",
+        "stocks": {}
+      }
+    },
+    "9061df9386fd87f5": {
+      "id": "9061df9386fd87f5",
+      "title": "'My spirit fell out of my body': Rihanna on attack",
+      "link": "https://economictimes.indiatimes.com/news/international/world-news/my-spirit-fell-out-of-my-body-rihanna-recounts-la-home-shooting-suspect-allegedly-used-chatgpt-to-plan-attack/articleshow/136866744.cms",
+      "summary": "",
+      "pub": "19 Dec 07:15 IST",
+      "pub_dt": "2026-12-19T01:45:52+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Celebrity news item with no connection to equity markets, company earnings, or sector dynamics. Pure human interest story.",
+        "stocks": {}
+      }
+    },
+    "7043840c9b9dc4c0": {
+      "id": "7043840c9b9dc4c0",
+      "title": "A 39-km strait punched above its weight in oil game",
+      "link": "https://economictimes.indiatimes.com/industry/energy/oil-gas/strait-of-hormuz-crisis-india-crude-oil-imports-russia-middle-east-energy-security-global-oil-prices-import-bill-supply-diversification-us-iran-conflict/articleshow/136858284.cms",
+      "summary": "",
+      "pub": "18 Dec 22:05 IST",
+      "pub_dt": "2026-12-18T16:35:59+00:00",
+      "sectors": [
+        "IT",
+        "Telecoms"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "mixed",
+        "reasoning": "Strategic strait control (likely Strait of Hormuz) impacts global oil prices and shipping costs, creating headwinds for Indian IT and telecom sectors via energy inflation, but tagged sectors are misaligned with direct impact. Mixed macro effect.",
+        "stocks": {}
+      }
+    },
+    "461e932d1ce1a6f8": {
+      "id": "461e932d1ce1a6f8",
+      "title": "IndiGo parent has a message on Adani-Gangwal buzz",
+      "link": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/gautam-adani-indigo-airline-talksinterglobe-aviation-breaks-silence-on-rakesh-gangwal-exploring-new-aviation-firm/articleshow/136855120.cms",
+      "summary": "",
+      "pub": "18 Dec 19:48 IST",
+      "pub_dt": "2026-12-18T14:18:39+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Internal corporate messaging from airline parent on ownership speculation. Without earnings impact, regulatory clarification, or competitive shift detail, this is neutral corporate governance news.",
+        "stocks": {}
+      }
+    },
+    "5b7c56ca7a0864a5": {
+      "id": "5b7c56ca7a0864a5",
+      "title": "IAF to get 25 Tejas Mk1A fighter jets from HAL",
+      "link": "https://economictimes.indiatimes.com/news/defence/iaf-to-accept-25-tejas-mk1a-fighter-jets-with-concessions-from-hal-what-makes-the-upgraded-aircraft-more-lethal-than-tejas-mk1/articleshow/136854053.cms",
+      "summary": "",
+      "pub": "18 Dec 19:13 IST",
+      "pub_dt": "2026-12-18T13:43:52+00:00",
+      "sectors": [
+        "Industrials"
+      ],
+      "stocks": [
+        "HAL"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "HAL contract win for 25 Tejas Mk1A fighter jets represents direct order book addition, revenue recognition, and validates indigenous defense manufacturing capability. Continuation of positive defense capex cycle post-trade deal completion.",
+        "stocks": {
+          "HAL": "positive"
+        }
+      }
+    },
+    "31619398764e9bc1": {
+      "id": "31619398764e9bc1",
+      "title": "IND vs SL ODI: 2 milestones in focus for Ro-Ko",
+      "link": "https://economictimes.indiatimes.com/news/sports/cricket/ind-vs-sl-3rd-odi-rohit-sharma-eyes-21000-international-runs-virat-kohli-aims-to-end-year-on-high/articleshow/136868255.cms",
+      "summary": "Ahmedabad: Indian batting icons Rohit Sharma and Virat Kohli will be eyeing to close off a run-filled 2026 with their final outing of the year during the third ODI against Sri Lanka at Ahmedabad's Narendra Modi Stadium on Saturday.Both Rohit and Virat are yet to hit an ODI century at the Narendra Modi Stadium. With the series now level 1-1, both Indian icons will have to produce big runs to help t",
+      "pub": "19 Dec 09:27 IST",
+      "pub_dt": "2026-12-19T03:57:28+00:00",
+      "sectors": [
+        "Autos",
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Sports milestone news has no direct impact on earnings, margins, or valuation of equities. This is a cricket commentary article with no material financial implications for any listed companies.",
+        "stocks": {}
+      }
+    },
+    "526a3c8987bef9e1": {
+      "id": "526a3c8987bef9e1",
+      "title": "Upcoming dividend, bonus issue, stock split record dates next week Dec 21-24: GAIL, Bosch, and Bambino Agro Industries",
+      "link": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-bonus-issue-stock-split-record-dates-next-week-dec-21-24-gail-bosch-and-bambino-agro-industries-11797652383581.html",
+      "summary": "Investors have three corporate actions to track: GAIL’s  ₹5 interim dividend record date is December 22, while December 23 is the record date for Bambino Agro’s  ₹1.60 final dividend and Bosch’s 3:1 bonus issue and 5:1 stock split.",
+      "pub": "19 Dec 09:33 IST",
+      "pub_dt": "2026-12-19T04:03:15+00:00",
+      "sectors": [
+        "Autos",
+        "IT",
+        "Telecoms"
+      ],
+      "stocks": [
+        "Bosch"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Corporate actions (dividend, bonus, stock split) are mechanical adjustments that don't impact underlying business fundamentals or valuation on a per-share basis. Bosch's 3:1 bonus and 5:1 split are technical rebalancings. Recent history shows Bosch traded neutral despite hitting peaks ahead of record date.",
+        "stocks": {
+          "Bosch": "neutral"
+        }
+      }
+    },
+    "a6b05a9ecb418fb7": {
+      "id": "a6b05a9ecb418fb7",
+      "title": "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook",
+      "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-nestle-india-tech-mahindra-lt-by-sumeet-bagadia-target-price-stop-loss-market-outlook-11797650147974.html",
+      "summary": "Stock market outlook: Sumeet Bagadia of Choice Broking believes that Dalal Street bias is moderately positive",
+      "pub": "19 Dec 09:19 IST",
+      "pub_dt": "2026-12-19T03:49:09+00:00",
+      "sectors": [
+        "Autos",
+        "IT",
+        "Industrials"
+      ],
+      "stocks": [
+        "BEL",
+        "L&T",
+        "M&M",
+        "Tech Mahindra"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "mixed",
+        "reasoning": "Recent history shows conflicting signals: Tech stocks including Tech Mahindra and BEL faced selloff headwinds (down 250+ pts on Sensex, tech laggards), breaking below 200-DMAs (negative). However, India's completed trade deals covering 50% of global GDP provide positive structural tailwinds for L&T (infrastructure/defense exports) and BEL (defense/telecom). M&M benefits from new EV product launch execution. Near-term momentum is weak, but macro backdrop improving.",
+        "stocks": {
+          "BEL": "mixed",
+          "L&T": "mixed",
+          "M&M": "positive",
+          "Tech Mahindra": "negative"
+        }
+      }
+    },
+    "66610148b3a723d8": {
+      "id": "66610148b3a723d8",
+      "title": "Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan",
+      "link": "https://www.livemint.com/market/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan-11797648796041.html",
+      "summary": "After racking up a record amount of fundraising this year, Taiwanese companies face a more challenging outlook as concerns increasingly swirl around the buildout in artificial intelligence and retreating markets.",
+      "pub": "19 Dec 08:23 IST",
+      "pub_dt": "2026-12-19T02:53:15+00:00",
+      "sectors": [
+        "IT",
+        "Industrials"
+      ],
+      "stocks": [
+        "HAL"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Taiwan AI fundraising boom 'widening cracks' signals pullback in AI investment sentiment and potential funding drought for tech companies. While HAL benefits from India's defense/disinvestment push (₹1.5 lakh crore announced Dec 15), Taiwan-focused headline indicates global AI capex cooling could reduce semiconductor/defense equipment demand tailwinds in coming quarters.",
+        "stocks": {
+          "HAL": "neutral"
+        }
+      }
+    },
+    "314c2af9f3e8b91f": {
+      "id": "314c2af9f3e8b91f",
+      "title": "AI encryption threat: Microsoft wants to make Windows and Office quantum-safe by 2027",
+      "link": "https://www.livemint.com/companies/news/ai-encryption-threat-microsoft-wants-to-make-windows-and-office-quantum-safe-by-2027-11797653482425.html",
+      "summary": "Microsoft has moved its target for making products quantum-safe forward to the end of 2027, citing growing concerns that advances in AI and future computing could threaten encryption.&amp;nbsp;",
+      "pub": "19 Dec 10:03 IST",
+      "pub_dt": "2026-12-19T04:33:56+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Microsoft's quantum-safe encryption initiative by 2027 is a long-term R&D/product development roadmap with no immediate earnings impact. This is a defensive strategic move addressing future security risks, not a revenue driver or margin catalyst for listed Indian IT companies.",
+        "stocks": {}
+      }
+    },
+    "468ed77a9a41354e": {
+      "id": "468ed77a9a41354e",
+      "title": "Binance hack: How the biggest crypto heist unfolded — the mystery firm, North Korea links behind $6.3 billion theft",
+      "link": "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html",
+      "summary": "Binance earlier disclosed that hackers lured a software engineer into downloading malware during a fake job interview conducted by a “fictitious company.”",
+      "pub": "19 Dec 08:55 IST",
+      "pub_dt": "2026-12-19T03:25:43+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Binance crypto hack is a cryptocurrency sector event with no direct relevance to Indian equity markets or listed companies. The security breach is specific to crypto infrastructure and does not impact earnings/margins of traditional Indian equities.",
+        "stocks": {}
+      }
+    },
+    "87a2795640ce95e0": {
+      "id": "87a2795640ce95e0",
+      "title": "Newly formed Skydance planning to delay salary hikes, bonuses till March; may begin layoffs in February: Report",
+      "link": "https://www.livemint.com/companies/news/newly-formed-skydance-planning-to-delay-salary-hikes-bonuses-till-march-may-begin-layoffs-in-february-report-11797647459256.html",
+      "summary": "Skydance is delaying employee salary hikes and bonuses until March, while planning to begin layoffs in February, according to a report. The move comes as CEO David Ellison-led company works to integrate Paramount and Warner Bros. Discovery following their merger.",
+      "pub": "19 Dec 08:10 IST",
+      "pub_dt": "2026-12-19T02:40:54+00:00",
+      "sectors": [
+        "Materials"
+      ],
+      "stocks": [
+        "ACC"
+      ],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Skydance's internal restructuring (salary delays, February layoffs) following Paramount merger is media/entertainment sector M&A integration news. ACC (cement/materials) has zero operational linkage to entertainment industry cost actions. Recent history confirms no correlation between entertainment sector moves and ACC fundamentals.",
+        "stocks": {
+          "ACC": "neutral"
+        }
+      }
+    },
+    "1f4faec191085723": {
+      "id": "1f4faec191085723",
+      "title": "Why OpenAI reversed its decision to put research and safety divisions under Mia Glaese — new report reveals",
+      "link": "https://www.livemint.com/companies/news/why-openai-reversed-its-decision-to-put-research-and-safety-divisions-under-mia-glaese-new-report-reveals-11797646500741.html",
+      "summary": "The company assigned its head of safety, Saachi Jain, to report to chief research officer Mark Chen, reversing a decision made earlier in the summer to put its research and safety divisions under Mia Glaese, a more junior executive who has quickly risen inside the company.",
+      "pub": "19 Dec 08:03 IST",
+      "pub_dt": "2026-12-19T02:33:11+00:00",
+      "sectors": [
+        "Autos",
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "OpenAI's internal organizational restructuring (safety/research division reporting lines) is a US AI company governance matter with no direct impact on Indian equity earnings or valuations. This is a talent/organizational efficiency move unrelated to business fundamentals of Indian-listed companies.",
+        "stocks": {}
+      }
+    },
+    "d62465821a019c07": {
+      "id": "d62465821a019c07",
+      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "link": "https://www.livemint.com/companies/second-google-engineer-resigns-publicly-amid-ai-concerns-11797645453062.html",
+      "summary": "Second Google engineer resigns publicly amid AI concerns",
+      "pub": "19 Dec 07:27 IST",
+      "pub_dt": "2026-12-19T01:57:32+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Public resignations over AI ethics concerns are reputational headwinds but do not materially impact Google's near-term earnings, margins, or growth trajectories. This reflects internal dissent on strategy rather than fundamental business deterioration, though repeated departures could signal talent attrition risks in AI talent wars.",
+        "stocks": {}
+      }
     }
   }
 }
