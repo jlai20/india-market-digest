@@ -613608,6 +613608,481 @@
           "Maruti Suzuki": "negative"
         }
       }
+    },
+    "e514000226bb514a": {
+      "id": "e514000226bb514a",
+      "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
+      "summary": "Here are the biggest laggards that have dragged the index down this year.",
+      "pub": "26 Dec 10:22 IST",
+      "pub_dt": "2026-12-26T04:52:06+00:00",
+      "sectors": [
+        "Banking",
+        "IT"
+      ],
+      "stocks": [
+        "HDFC Bank",
+        "Infosys"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Both HDFC Bank and Infosys are listed among 2026's worst Nifty performers despite analyst Buy calls for 2027, indicating significant YTD underperformance. Infosys faces multiple structural headwinds: GST evasion case creating regulatory risk, stricter office attendance rules increasing costs, bench-warming post-training indicating execution challenges, and macro AI displacement concerns. HDFC Bank's decline contrasts with analyst optimism, suggesting valuation repricing may be incomplete.",
+        "stocks": {
+          "HDFC Bank": "negative",
+          "Infosys": "negative"
+        }
+      }
+    },
+    "f34a971671ae8923": {
+      "id": "f34a971671ae8923",
+      "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
+      "summary": "Adani Group:  A nearly Rs 1.4 lakh crore rise in market value, fresh institutional investments and aggressive acquisitions powered its comeback.",
+      "pub": "26 Dec 09:50 IST",
+      "pub_dt": "2026-12-26T04:20:11+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Sector-level commentary on Adani Group's market value gains and institutional flows lacks specific earnings/operational impact details. While the ₹1.4 lakh crore market cap recovery and aggressive M&A activity signal investor confidence and growth optionality, the article provides no insight into profitability, margin expansion, or competitive positioning changes.",
+        "stocks": {}
+      }
+    },
+    "c51ee0e760de603e": {
+      "id": "c51ee0e760de603e",
+      "title": "India's retail sector is chasing 10% growth in 2027, but shoppers may have other plans",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/indias-retail-sector-is-chasing-10-growth-in-2027-but-shoppers-may-have-other-plans/articleshow/137052560.cms",
+      "summary": "India’s retail sector could grow around 10% in 2027 after expanding an estimated 7-8% in 2026, supported by demand from smaller cities, digital commerce, quick commerce and continued investment in retail infrastructure. But profitability will remain a key challenge as higher input, labour and rental costs squeeze margins, while retailers increase their use of AI and focus on affordability, operati",
+      "pub": "25 Dec 10:33 IST",
+      "pub_dt": "2026-12-25T05:03:53+00:00",
+      "sectors": [
+        "E-Commerce",
+        "IT",
+        "Industrials"
+      ],
+      "stocks": [
+        "HAL"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "mixed",
+        "reasoning": "India's retail sector 10% growth target for 2027 (vs 7-8% in 2026) suggests volume expansion but profitability faces material headwinds from rising input, labour, and rental costs squeezing margins. HAL's tagging appears tangential to retail sector analysis. Analyst endorsement of HAL with 15-32% upside targets reflects defence/PSU sector optimism independent of retail dynamics.",
+        "stocks": {
+          "HAL": "neutral"
+        }
+      }
+    },
+    "9a3904e624116254": {
+      "id": "9a3904e624116254",
+      "title": "US-China trade truce lifts emerging market stocks",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms",
+      "summary": "Stocks and currencies rose after US and Chinese officials agreed to extend their trade truce by six months, easing concerns over global commerce and lifting demand for riskier assets in emerging markets. MSCI’s developing-market equity index gained 0.9%, and Taiwan’s stocks advanced 2%. US technology gains countered worries over tighter chip-export limits, as SK Hynix planned a $10 billion AI and ",
+      "pub": "26 Dec 08:38 IST",
+      "pub_dt": "2026-12-26T03:08:11+00:00",
+      "sectors": [
+        "Autos",
+        "IT",
+        "Telecoms"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "US-China trade truce extension by six months significantly de-risks global commerce and lifts emerging market demand, directly benefiting India's IT and telecom export sectors. MSCI developing-market index gain of 0.9% and reduced trade war uncertainty should support Indian IT sector valuations and IT services demand, offsetting prior headwinds from chip-export restrictions.",
+        "stocks": {}
+      }
+    },
+    "824bb10d297733c6": {
+      "id": "824bb10d297733c6",
+      "title": "A year of market shocks leaves Wall Street split on 2027 trades",
+      "link": "https://economictimes.indiatimes.com/markets/rssfeeds/Lu Wang",
+      "summary": "Wall Street’s 2027 outlook is split as investors weigh inflation, interest rates and artificial intelligence investment. Economists differ on whether the Federal Reserve will raise or cut rates, while strategists debate S&amp;P 500 targets tied to earnings, valuations and AI returns. Continued spending could support growth and fuel inflation; a pullback may weaken activity, prompt rate cuts and re",
+      "pub": "26 Dec 08:29 IST",
+      "pub_dt": "2026-12-26T02:59:32+00:00",
+      "sectors": [
+        "Banking",
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Wall Street's split 2027 outlook reflects macro uncertainty on Fed policy (rate cuts vs hikes), inflation trajectory, and AI investment sustainability, creating binary outcomes. For Indian equity investors, this represents macro headwind/tailwind risk rather than idiosyncratic company-level impact, warranting wait-and-see positioning until policy clarity emerges.",
+        "stocks": {}
+      }
+    },
+    "b820bb0e0a217db2": {
+      "id": "b820bb0e0a217db2",
+      "title": "India-US trade deal: What India held on to",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-what-india-held-on-to/articleshow/137053854.cms",
+      "summary": "India’s interim trade deal with the US is presented as a way to expand market access for exporters while keeping sensitive areas such as agriculture, data localisation and energy policy protected. It also argues that the $500 billion purchase figure is an intention rather than a binding commitment, while tariff concessions could support labour-intensive exports, investment and supply-chain diversi",
+      "pub": "26 Dec 10:33 IST",
+      "pub_dt": "2026-12-26T05:03:13+00:00",
+      "sectors": [
+        "IT",
+        "Materials",
+        "Telecoms"
+      ],
+      "stocks": [
+        "ACC"
+      ],
+      "macro": true,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "India-US interim trade deal protecting sensitive areas (agriculture, data localisation, energy) while targeting tariff concessions for labour-intensive exports directly benefits Indian exporters and manufacturing. ACC as a materials/infrastructure play benefits from supply-chain diversification momentum and $500bn intention creating long-term export visibility, though the commitment remains non-binding.",
+        "stocks": {
+          "ACC": "positive"
+        }
+      }
+    },
+    "e9c5ea279f8631de": {
+      "id": "e9c5ea279f8631de",
+      "title": "Chandigarh Election Result 2026: Who is winning?",
+      "link": "https://economictimes.indiatimes.com/news/new-updates/chandigarh-election-result-2026-bjp-vs-congress-vs-aap-who-is-winning-mc-nagar-nigam-chunav-check-full-winner-list/articleshow/137053805.cms",
+      "summary": "",
+      "pub": "26 Dec 10:30 IST",
+      "pub_dt": "2026-12-26T05:00:39+00:00",
+      "sectors": [
+        "Industrials"
+      ],
+      "stocks": [
+        "L&T"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Chandigarh election result announcement lacks direct operational relevance to L&T's earnings, margins, or growth drivers. L&T's recent positive tailwinds (AM Naik legacy stability, Mitsubishi JV acquisition consolidating 100% ownership, infrastructure order book visibility) remain intact independent of regional electoral outcomes.",
+        "stocks": {
+          "L&T": "neutral"
+        }
+      }
+    },
+    "e2436481def84542": {
+      "id": "e2436481def84542",
+      "title": "Loan to daughter-in-law: Income tax implications?",
+      "link": "https://economictimes.indiatimes.com/wealth/tax/if-i-lend-rs-30-lakh-to-my-daughter-in-law-will-there-be-any-income-tax-implications-for-either-of-us/articleshow/137015357.cms",
+      "summary": "",
+      "pub": "26 Dec 08:10 IST",
+      "pub_dt": "2026-12-26T02:40:00+00:00",
+      "sectors": [
+        "Banking"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Generic tax advice on loans to family members lacks direct implications for banking sector stocks' earnings, regulatory compliance, or competitive positioning. The article provides no insight into deposit mobilization, credit growth, NPA trends, or policy changes affecting banking sector profitability.",
+        "stocks": {}
+      }
+    },
+    "a6e0d1bc2026b076": {
+      "id": "a6e0d1bc2026b076",
+      "title": "Chandigarh begins counting votes for 35 civic wards",
+      "link": "https://economictimes.indiatimes.com/news/politics-and-nation/chandigarh-municipal-corporation-vote-counting-begins-amid-tight-security/articleshow/137053165.cms",
+      "summary": "",
+      "pub": "26 Dec 09:38 IST",
+      "pub_dt": "2026-12-26T04:08:27+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Local municipal election results have no direct impact on equity markets, earnings, or valuations. This is a political/administrative event with no corporate or macroeconomic implications for listed companies.",
+        "stocks": {}
+      }
+    },
+    "26b510980f11cd61": {
+      "id": "26b510980f11cd61",
+      "title": "King Charles champions humanity in AI-driven world",
+      "link": "https://economictimes.indiatimes.com/news/international/world-news/king-charles-urges-compassion-over-technology-in-christmas-message-reflects-on-changing-world/articleshow/137052736.cms",
+      "summary": "",
+      "pub": "26 Dec 09:09 IST",
+      "pub_dt": "2026-12-26T03:39:23+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "A thematic statement by King Charles on AI and humanity lacks specificity on regulatory policy, funding, or competitive dynamics that would materially impact IT sector earnings or valuations. This is a broad commentary rather than actionable corporate/policy news.",
+        "stocks": {}
+      }
+    },
+    "ceba3fc9469d2bce": {
+      "id": "ceba3fc9469d2bce",
+      "title": "Are banks open or closed today?",
+      "link": "https://economictimes.indiatimes.com/wealth/save/saturday-bank-holiday-december-26-are-sbi-hdfc-bank-icici-bank-and-other-banks-open-or-closed/articleshow/137042772.cms",
+      "summary": "",
+      "pub": "26 Dec 07:00 IST",
+      "pub_dt": "2026-12-26T01:30:00+00:00",
+      "sectors": [
+        "Banking"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "A query about banking holiday hours is administrative logistical information with no impact on bank earnings, margins, or competitive positioning. Market holidays are standard calendar events.",
+        "stocks": {}
+      }
+    },
+    "cccd44bcfb39535b": {
+      "id": "cccd44bcfb39535b",
+      "title": "Three killed in J&amp;K avalanche amid heavy snowfall",
+      "link": "https://economictimes.indiatimes.com/news/india/three-killed-in-jk-avalanche-amid-heavy-snowfall-thunderstorms-trigger-alert-in-rajouri-district/articleshow/137051985.cms",
+      "summary": "",
+      "pub": "26 Dec 07:57 IST",
+      "pub_dt": "2026-12-26T02:27:30+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "A natural disaster (avalanche) causing fatalities is tragic but has no direct impact on listed company earnings, operations, or sector valuations unless it disrupts specific infrastructure or industries.",
+        "stocks": {}
+      }
+    },
+    "ef6f6b6361913064": {
+      "id": "ef6f6b6361913064",
+      "title": "BJP takes its 2027 poll pitch on the road",
+      "link": "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/bjp-steps-up-up-election-push-with-second-phase-of-jan-ashirwad-yatra/articleshow/137053006.cms",
+      "summary": "The BJP will launch the second phase of its 'Jan Ashirwad Yatra' across three organisational regions of Uttar Pradesh on Saturday, intensifying its outreach ahead of the 2027 Assembly elections.The yatras will begin in the Kanpur-Bundelkhand, West and Gorakhpur regions, a day after the party kicked off the first phase across the Awadh, Braj and Kashi regions on Friday.In the Kanpur-Bundelkhand reg",
+      "pub": "26 Dec 09:29 IST",
+      "pub_dt": "2026-12-26T03:59:56+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "BJP's pre-election political campaign in UP is a macro political event but has no direct impact on corporate earnings, margins, or valuations of listed companies. Electoral outcomes have indirect macro implications but campaign announcements alone lack concrete policy/business implications.",
+        "stocks": {}
+      }
+    },
+    "f3ebf4d2a50ad7dd": {
+      "id": "f3ebf4d2a50ad7dd",
+      "title": "Neogen Chemicals eyes strong earnings growth on battery chemicals push",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/neogen-bets-on-battery-chemical-business-for-growth-but-valuation-runs-hot/articleshow/137052089.cms",
+      "summary": "ET Intelligence Group: Neogen Chemicals is banking on a sharp ramp-up in the battery chemicals business, higher capacity utilisation and recovery in the core specialty chemicals operations to drive earnings growth over the next three years. Shares of the company have jumped 24% since October 31 when it announced the September quarter numbers.The company expects the battery chemicals business to ge",
+      "pub": "26 Dec 08:14 IST",
+      "pub_dt": "2026-12-26T02:44:58+00:00",
+      "sectors": [
+        "Banking",
+        "Materials"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "Neogen Chemicals' battery chemicals business ramp-up, capacity utilization recovery, and specialty chemicals improvement directly support earnings growth guidance over 3 years. The 24% share price appreciation since October reflects market confidence in this growth trajectory, suggesting positive momentum continuation.",
+        "stocks": {}
+      }
+    },
+    "78799af3f66ae20a": {
+      "id": "78799af3f66ae20a",
+      "title": "Retail cash participation slips, equity derivatives trading scales 9-month high",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/retail-cash-participation-slips-equity-derivatives-trading-scales-9-month-high/articleshow/137051990.cms",
+      "summary": "Mumbai: Individual investor participation in the cash market fell to 12.1 million in November, compared with a two-year high of 14.3 million in October, even as activity in equity derivatives climbed to a nine-month high.According to NSE Pulse data, the number of individual investors trading in equity derivatives increased to 3.83 million from 3.55 million in the previous month. Individual investo",
+      "pub": "26 Dec 07:59 IST",
+      "pub_dt": "2026-12-26T02:29:55+00:00",
+      "sectors": [
+        "Autos",
+        "IT",
+        "Materials"
+      ],
+      "stocks": [
+        "ACC"
+      ],
+      "macro": true,
+      "sentiment": {
+        "overall": "mixed",
+        "reasoning": "Retail cash participation declining 15% (14.3M to 12.1M) signals weakening retail engagement in equities, potentially pressuring volumes and brokerage revenues; however, derivatives activity climbing to 9-month highs suggests capital rotation toward leveraged instruments. For ACC specifically, the recent history shows mixed macro conditions (bond yield pressure, refinancing risks offset by PE fundraising strength), making this segment data conflicting.",
+        "stocks": {
+          "ACC": "mixed"
+        }
+      }
+    },
+    "7d5581caeccb0982": {
+      "id": "7d5581caeccb0982",
+      "title": "Upcoming IPOs next week, Dec 28-Jan 1 : 5 new issues to open, 9 listing- Check price band, issue size, and other details",
+      "link": "https://www.livemint.com/market/ipo/upcoming-ipos-next-week-dec-28-jan-1-5-new-issues-to-open-9-listing-check-price-band-issue-size-and-other-details-11798259195052.html",
+      "summary": "Five IPOs are expected to open for subscription between December 28 and January 1, including three mainboard offerings: Oswal Cables, Shriram Food Industries and Transline Technologies.&amp;nbsp;",
+      "pub": "26 Dec 10:32 IST",
+      "pub_dt": "2026-12-26T05:02:58+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "IPO calendar announcements are logistical/administrative information reflecting capital market activity but do not establish direct earnings impact, competitive dynamics, or valuation shifts for existing listed companies. IPO pipelines signal capital formation momentum but lack specificity on fundamentals.",
+        "stocks": {}
+      }
+    },
+    "6deec4574c2d54d5": {
+      "id": "6deec4574c2d54d5",
+      "title": "Stocks to buy under  ₹200: Mehul Kothari of Anand Rathi recommends three shares — PNB, Samvardhana Motherson, Sintercom",
+      "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-three-shares-pnb-samvardhana-motherson-sintercom-11798257123014.html",
+      "summary": "Stock market outlook: Mehul Kothari of Anand Rathi believes the near-term outlook remains cautious",
+      "pub": "26 Dec 09:57 IST",
+      "pub_dt": "2026-12-26T04:27:13+00:00",
+      "sectors": [
+        "Autos",
+        "Banking",
+        "IT",
+        "Industrials"
+      ],
+      "stocks": [
+        "BEL",
+        "Motherson",
+        "PNB"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "mixed",
+        "reasoning": "Analyst recommendation for sub-₹200 stocks including PNB and Motherson provides positive sentiment, but recent history shows broad technical weakness (both stocks closed below 200-DMAs and VWAP). BEL has offsetting positives (₹1,034 crore order) countered by macroeconomic headwinds (rupee depreciation, market selloff). Near-term caution outlook suggests limited upside despite analyst endorsement.",
+        "stocks": {
+          "BEL": "mixed",
+          "Motherson": "neutral",
+          "PNB": "mixed"
+        }
+      }
+    },
+    "8fefb973bb047a6d": {
+      "id": "8fefb973bb047a6d",
+      "title": "Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000",
+      "link": "https://www.livemint.com/market/commodities/gold-outlook-2027-wall-street-sees-20-rebound-why-goldman-sachs-ubs-bofa-expect-prices-to-hit-5000-11798254824669.html",
+      "summary": "After gold’s sharp 2026 sell-off, analysts expect prices to recover in 2027, with a Financial Times survey’s median forecast near $4,500 an ounce.&amp;nbsp;",
+      "pub": "26 Dec 09:18 IST",
+      "pub_dt": "2026-12-26T03:48:09+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Gold price outlook (target $4,500-$5,000 for 2027) reflects sectoral commodity trends and geopolitical safe-haven demand, but has no direct impact on Indian equity earnings, margins, or valuations. This is a commodity macro story unrelated to stock fundamentals.",
+        "stocks": {}
+      }
+    },
+    "d45c0d1ab5964494": {
+      "id": "d45c0d1ab5964494",
+      "title": "US Markets: Could slowing down AI make Anthropic billions? Why its 2027 safety bet could be a major business opportunity",
+      "link": "https://www.livemint.com/market/stock-market-news/us-markets-could-slowing-down-ai-make-anthropic-billions-why-its-2027-safety-bet-could-be-a-major-business-opportunity-11798251440932.html",
+      "summary": "Anthropic is testing safeguards to slow AI self-improvement as researchers warn that increasingly capable systems could emerge by 2027.&amp;nbsp;",
+      "pub": "26 Dec 08:41 IST",
+      "pub_dt": "2026-12-26T03:11:16+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Anthropic's AI safety testing and 2027 product strategy is relevant to global AI competitive dynamics but does not directly impact Indian equity earnings or valuations. This is a foreign private company development with no domestic stock market implications.",
+        "stocks": {}
+      }
+    },
+    "f8f24d64e81944f5": {
+      "id": "f8f24d64e81944f5",
+      "title": "Coinbase ‘exploited’, ‘$86 million’ siphoned off, but chief says 'small amount' taken: Here's what happened",
+      "link": "https://www.livemint.com/companies/coinbase-exploited-86-million-siphoned-off-but-chief-says-small-amount-taken-heres-what-happened-11798255982359.html",
+      "summary": "The largest US crypto exchange confirmed on Christmas Day that a flaw in how it processes deposits had been exploited to take corporate funds.",
+      "pub": "26 Dec 09:24 IST",
+      "pub_dt": "2026-12-26T03:54:32+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Coinbase's $86 million exploit is a US-specific crypto exchange incident with no bearing on Indian equity markets, earnings, or regulatory frameworks. While negative for Coinbase operationally, it has no India-specific stock impact.",
+        "stocks": {}
+      }
+    },
+    "ba0169f4a1529181": {
+      "id": "ba0169f4a1529181",
+      "title": "Andhra CM N Chandrababu Naidu inaugurates Bengaluru-based Ethereal's  ₹578 crore rocket testing facility | Details",
+      "link": "https://www.livemint.com/companies/news/andhra-cm-n-chandrababu-naidu-inaugurates-bengaluru-based-ethereals-rs-578-crore-rocket-testing-facility-details-11798255527817.html",
+      "summary": "Andhra Pradesh CM N Chandrababu Naidu inaugurated EtherealX's  ₹578-crore rocket testing facility in Tirupati, marking the first operational rocket facility in the state's proposed Space City. The project is expected to create 582 jobs and support the development of reusable launch vehicles.",
+      "pub": "26 Dec 09:09 IST",
+      "pub_dt": "2026-12-26T03:39:27+00:00",
+      "sectors": [
+        "Autos",
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "EtherealX's ₹578 crore rocket testing facility inauguration in Andhra Pradesh is a space sector infrastructure development with job creation potential, but lacks direct link to publicly traded Indian equities. This is a startup/emerging sector event without impact on listed company valuations.",
+        "stocks": {}
+      }
+    },
+    "ab08fb7c0619faff": {
+      "id": "ab08fb7c0619faff",
+      "title": "Japan residents sue GLP to halt data centre project, first suit against developer",
+      "link": "https://www.livemint.com/companies/japan-residents-sue-glp-to-halt-data-centre-project-first-suit-against-developer-11798256147161.html",
+      "summary": "JAPAN-DATACENTRE/GLP-LAWSUIT (CORRECTED, PIX):CORRECTED-Japan residents sue GLP to halt data centre project, first suit against developer",
+      "pub": "26 Dec 09:05 IST",
+      "pub_dt": "2026-12-26T03:35:46+00:00",
+      "sectors": [
+        "Autos",
+        "IT",
+        "Industrials"
+      ],
+      "stocks": [
+        "HAL",
+        "L&T"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "GLP's data centre lawsuit in Japan is a regulatory/legal headwind for a foreign investor but has no direct operational impact on HAL or L&T's Indian business, earnings, or margins. Recent history shows HAL received positive analyst endorsement for 2027 gains, unrelated to this Japan-specific litigation.",
+        "stocks": {
+          "HAL": "neutral",
+          "L&T": "neutral"
+        }
+      }
+    },
+    "33f6f8fdfa2fbce5": {
+      "id": "33f6f8fdfa2fbce5",
+      "title": "Toyota Sets 2027 Production Target at 10 Million Cars",
+      "link": "https://www.livemint.com/companies/toyota-sets-2027-production-target-at-10-million-cars-11798255154733.html",
+      "summary": "Toyota Motor Corp. is targeting global output of 10 million cars next year, capitalizing on growing demand for hybrid and electric vehicles in North America and China as popularity wanes for traditional gasoline-powered cars.",
+      "pub": "26 Dec 08:49 IST",
+      "pub_dt": "2026-12-26T03:19:14+00:00",
+      "sectors": [
+        "Autos"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Toyota's 10 million car production target for 2027 reflects positive global demand for hybrids and EVs, but has no direct impact on Indian auto stocks. This is a competitor's strategic capacity guidance without earnings implications for Indian manufacturers or component suppliers.",
+        "stocks": {}
+      }
+    },
+    "8976d875b5ff46a7": {
+      "id": "8976d875b5ff46a7",
+      "title": "Bombay HC crackdown on 100 entities selling fake Purplle cosmetics on Amazon, Flipkart, Meesho — what's the case?",
+      "link": "https://www.livemint.com/companies/news/bombay-hc-crackdown-on-100-entities-selling-fake-purplle-cosmetics-on-amazon-flipkart-meesho-whats-the-case-11798251516789.html",
+      "summary": "To stop ‘whack-a-mole’ anti-evasive re-listing, the high court restrained 100 named sellers and John Doe defendants from infringing Manash Lifestyle’s trademarks and copyrights.",
+      "pub": "26 Dec 08:13 IST",
+      "pub_dt": "2026-12-26T02:43:55+00:00",
+      "sectors": [
+        "Autos",
+        "IT",
+        "Telecoms"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Bombay HC's crackdown on 100 sellers of counterfeit Purplle cosmetics protects trademark holder Manash Lifestyle but is a legal enforcement action against e-commerce fraud. This lacks direct impact on listed Indian equity earnings or valuations—it is a consumer fraud/IP protection story.",
+        "stocks": {}
+      }
     }
   }
 }
