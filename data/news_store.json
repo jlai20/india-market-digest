@@ -619792,6 +619792,803 @@
         "reasoning": "Leadership changes in healthtech firms indicate strategic repositioning toward profitability, which is positive for long-term margin expansion and unit economics. However, top-level churn can create near-term execution risk and uncertainty around growth investments.",
         "stocks": {}
       }
+    },
+    "1e07b2131e56e50c": {
+      "id": "1e07b2131e56e50c",
+      "title": "Olectra Greentech among 4 stocks showing RSI Trending Up. Do you own any?",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/olectra-greentech-among-4-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/137127965.cms",
+      "summary": "Four Nifty500 stocks that gained over 4.5% on December 28 featured in StockEdge's RSI Trending Up scan, as their Relative Strength Index crossed above 50 from below.",
+      "pub": "29 Dec 10:18 IST",
+      "pub_dt": "2026-12-29T04:48:00+00:00",
+      "sectors": [
+        "IT",
+        "Industrials"
+      ],
+      "stocks": [
+        "BEL"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "BEL's RSI trending up technical signal is contradicted by sustained deterioration in recent history: multiple closes below 200-DMA and VWAP, 1% slip on Dec 29, and macro headwinds (rupee depreciation to 92.93/$, global weakness). Recent order wins provide earnings support but are overshadowed by technical breakdown and near-term momentum loss.",
+        "stocks": {
+          "BEL": "negative"
+        }
+      }
+    },
+    "dbcbc4c7c1360af7": {
+      "id": "dbcbc4c7c1360af7",
+      "title": "Dr. Reddy's Laboratories among 3 stocks showing White Marubozu Pattern. Do you own any?",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/dr-reddys-laboratories-among-3-stocks-showing-white-marubozu-pattern-do-you-own-any/slideshow/137127930.cms",
+      "summary": "Endurance Technologies, UNO Minda and Dr Reddy's Laboratories featured on StockEdge's White Marubozu scan of the Nifty500. The bullish candlestick, with no upper shadow and little or no lower shadow, points to strong buying momentum through the session. Endurance led with a 5.03% gain, followed by UNO Minda at 4.12% and Dr Reddy's at 2.18%.",
+      "pub": "29 Dec 10:13 IST",
+      "pub_dt": "2026-12-29T04:43:56+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "White Marubozu pattern signals strong intraday bullish momentum with 2.18-5.03% gains across the three stocks, indicating institutional accumulation and breakout potential. The pattern suggests shift from indecision to directional buying, though no company-specific catalysts are evident from recent history.",
+        "stocks": {}
+      }
+    },
+    "686ab386ab30514f": {
+      "id": "686ab386ab30514f",
+      "title": "Stock Market Live Updates: Sensex falls 250 points, Nifty below 25,300; PSU bank stocks slide",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms",
+      "summary": "",
+      "pub": "29 Dec 07:03 IST",
+      "pub_dt": "2026-12-29T01:33:06+00:00",
+      "sectors": [
+        "Banking",
+        "Industrials"
+      ],
+      "stocks": [
+        "BEL"
+      ],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "BEL's slide amid broader PSU bank selloff reflects market-wide loss of confidence and near-term downside pressure. BEL's sustained technical weakness (closes below 200-DMA, VWAP breakdown) continues despite positive order intake, indicating investor sentiment deterioration. Sensex's 250-point fall creates negative multiplier for PSU stocks.",
+        "stocks": {
+          "BEL": "negative"
+        }
+      }
+    },
+    "79b3087fb2573bac": {
+      "id": "79b3087fb2573bac",
+      "title": "NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any?",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/nse-jio-platforms-among-50-stocks-to-see-lock-in-expiries-in-january-do-you-own-any/slideshow/137130271.cms",
+      "summary": "Nuvama estimates about 50 Indian stocks will see pre-listing shareholder lock-ins expire in January 2027. Through March, 149 stocks are projected to unlock shares worth more than $100 billion. January names include SBI Funds Management, HDB Financial Services, Anthem Biosciences, Jio Platforms and NSE, alongside Oravel Stays, Atomberg Technologies and Carlsberg India. Eligibility permits sales but",
+      "pub": "29 Dec 11:48 IST",
+      "pub_dt": "2026-12-29T06:18:56+00:00",
+      "sectors": [
+        "Banking",
+        "Telecoms"
+      ],
+      "stocks": [
+        "Reliance Jio",
+        "SBI"
+      ],
+      "macro": true,
+      "sentiment": {
+        "overall": "mixed",
+        "reasoning": "Lock-in expiries in January create immediate near-term selling pressure ($100B+ worth through March) and potential downside volatility for NSE and Jio Platforms, offsetting positive 2027 growth narratives. SBI faces competing pressures: strong earnings consensus and 20% 2027 upside targets offset by recent cyberattacks (3+ hour outages), special FD rate pressure on margins, and lock-in related selling headwinds.",
+        "stocks": {
+          "Reliance Jio": "negative",
+          "SBI": "mixed"
+        }
+      }
+    },
+    "8cf7432b6b61204f": {
+      "id": "8cf7432b6b61204f",
+      "title": "Higher US yields, oil drag India bonds in muted trade",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/higher-us-yields-oil-drag-india-bonds-in-muted-trade/articleshow/137128180.cms",
+      "summary": "Indian government bonds weakened early Tuesday as rising US Treasury yields and crude oil prices pressured markets. Monday’s trading volume fell to a four-year low, with 118 billion rupees exchanged, CCIL data showed. Brent and 10-year US yields climbed, lifting the 2036 benchmark to 7.2843%. A state debt auction, possible extra spending and awaited borrowing calendars fueled supply worries; liqui",
+      "pub": "29 Dec 10:36 IST",
+      "pub_dt": "2026-12-29T05:06:07+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Rising US Treasury yields (benchmark 2036 at 7.2843%) and crude oil prices (Brent at $91.33) are headwinds for Indian fixed-income and equities. The 4-year low trading volume signals liquidity stress, while supply concerns from state debt auctions and borrowing calendars will compress valuations. Macro backdrop deteriorates for India's cost of capital and growth assets.",
+        "stocks": {}
+      }
+    },
+    "07648bef46411a78": {
+      "id": "07648bef46411a78",
+      "title": "USA Rare Earth stock jumps: What's driving the rally?",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/usa-rare-earth-stock-jumps-whats-driving-the-rally/slideshow/137128324.cms",
+      "summary": "USA Rare Earth shares surged 13% amid renewed US-China trade tensions and potential Chinese export restrictions, boosting investor interest despite weak earnings, production challenges and ongoing commercialisation risks.",
+      "pub": "29 Dec 10:30 IST",
+      "pub_dt": "2026-12-29T05:00:45+00:00",
+      "sectors": [
+        "Industrials"
+      ],
+      "stocks": [
+        "HAL"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "HAL benefits from renewed US-China trade tensions and potential Chinese rare-earth export restrictions, which boost demand for India's defense/aerospace industrial capacity. While USA Rare Earth's 13% rally reflects geopolitical tailwinds, HAL's listed analyst endorsement (Religare: 15-32% upside) suggests strong 2027 outlook on defense capex cycle, partially offsetting near-term macro headwinds.",
+        "stocks": {
+          "HAL": "positive"
+        }
+      }
+    },
+    "c5cc93cdd7a40e4b": {
+      "id": "c5cc93cdd7a40e4b",
+      "title": "Rupee falls 5 paise to 93.63 against US dollar in early trade",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-5-paise-to-93-63-against-us-dollar-in-early-trade/articleshow/137127654.cms",
+      "summary": "The rupee weakened five paise to 93.63 against the dollar in Tuesday’s early interbank trade, pressured by a stronger US currency, rising crude prices, geopolitical tensions, and losses in domestic equities. Brent crude stood at USD 91.33 per barrel and the dollar index at 106.45. The currency had closed Monday at 93.58 after a 57-paise decline, while November industrial output growth slowed to 2.",
+      "pub": "29 Dec 10:07 IST",
+      "pub_dt": "2026-12-29T04:37:05+00:00",
+      "sectors": [
+        "Banking",
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Rupee weakening to 93.63/$ (5 paise decline on Dec 31, 57 paise decline on Dec 30) driven by stronger dollar, rising crude ($91.33), and domestic equity losses creates persistent headwinds for India's import costs, corporate margins, and foreign investor flows. November industrial output slowdown (2%) compounds macro deterioration and growth concerns for export-linked sectors.",
+        "stocks": {}
+      }
+    },
+    "543ae1df1adca652": {
+      "id": "543ae1df1adca652",
+      "title": "Stock Market Live Updates: Sensex falls over 250 points, Nifty below 25,300; PSU bank stocks slide",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms",
+      "summary": "",
+      "pub": "29 Dec 07:03 IST",
+      "pub_dt": "2026-12-29T01:33:06+00:00",
+      "sectors": [
+        "Banking",
+        "Industrials"
+      ],
+      "stocks": [
+        "BEL"
+      ],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "BEL's continued slide in PSU bank selloff reflects acceleration of technical deterioration and loss of market confidence. With Sensex down 250+ points, Nifty below 25,300, and multiple negative technical signals (200-DMA breaks, VWAP closures), BEL faces both macro headwinds and micro momentum loss despite recent ₹1,035 crore order intake. Near-term support levels at risk.",
+        "stocks": {
+          "BEL": "negative"
+        }
+      }
+    },
+    "1a6a6856cca2ae6b": {
+      "id": "1a6a6856cca2ae6b",
+      "title": "India's sugar mills find a sweeter deal overseas as crop outlook sours",
+      "link": "https://economictimes.indiatimes.com/news/economy/agriculture/india-sugar-mills-find-a-sweeter-deal-overseas-as-crop-outlook-sours-import-global-prices/articleshow/137127549.cms",
+      "summary": "Buyers in India have booked 700,000 to 800,000 tonnes of raw sugar under a quota without import duties. About 400,000 tonnes have arrived, and imports may reach 3 million tonnes during the 2026-27 season. New Delhi extended the quota through July as prices fell and Brazil’s harvest accelerated in November. India’s sugar output is projected at 26.5 million tonnes, down five per cent, as weather dis",
+      "pub": "29 Dec 10:15 IST",
+      "pub_dt": "2026-12-29T04:45:24+00:00",
+      "sectors": [
+        "Materials"
+      ],
+      "stocks": [
+        "ACC"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "India's sugar output decline of 5% to 26.5 million tonnes combined with accelerating Brazilian harvest and extended import quotas will pressure domestic sugar prices and compress margins for Indian sugar mills. This directly impacts earnings visibility for sugar-linked stocks and signals continued sector headwinds, though ACC as a cement company has only indirect exposure through construction demand linkages.",
+        "stocks": {
+          "ACC": "neutral"
+        }
+      }
+    },
+    "b76abcfa33bfd602": {
+      "id": "b76abcfa33bfd602",
+      "title": "In 2026, FMCG giants expanded your bathroom shelf",
+      "link": "https://economictimes.indiatimes.com/industry/cons-products/fmcg/selling-indians-one-more-product-became-big-business-in-the-year-hindustan-unilever-hul-emami-marico-nestle-dabur-product-premiumisation-skincare-segment-2026-year-ender/articleshow/137128688.cms",
+      "summary": "",
+      "pub": "29 Dec 11:24 IST",
+      "pub_dt": "2026-12-29T05:54:15+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Sector-level commentary on FMCG bathroom shelf expansion lacks specific earnings or margin impact data and no stocks are tagged for analysis.",
+        "stocks": {}
+      }
+    },
+    "66724202fc59d682": {
+      "id": "66724202fc59d682",
+      "title": "Hasina's border bid triggers fresh India-B'desh row",
+      "link": "https://economictimes.indiatimes.com/news/india/sheikh-hasina-row-bangladesh-accuses-india-of-facilitating-staged-event-at-border/articleshow/137129083.cms",
+      "summary": "",
+      "pub": "29 Dec 11:29 IST",
+      "pub_dt": "2026-12-29T05:59:56+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "India-Bangladesh border tensions are geopolitical in nature with no direct or immediate earnings impact on listed Indian equities; impact would manifest only if tensions escalate to trade restrictions or security costs.",
+        "stocks": {}
+      }
+    },
+    "91b9ea6cfe42e4b5": {
+      "id": "91b9ea6cfe42e4b5",
+      "title": "Jammu &amp; Kashmir Weather: Snowfall, fog disrupt life",
+      "link": "https://economictimes.indiatimes.com/news/new-updates/jammu-kashmir-weather-today-fresh-snowfall-and-dense-fog-disrupt-normal-life-as-temperatures-drop-below-zero-check-latest-updates-on-flights-trains-and-road-connectivity/articleshow/137129114.cms",
+      "summary": "",
+      "pub": "29 Dec 11:26 IST",
+      "pub_dt": "2026-12-29T05:56:16+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "J&K snowfall and fog disruptions are localized weather events with no material impact on national equity valuations or earnings forecasts.",
+        "stocks": {}
+      }
+    },
+    "1464c7e632e100b3": {
+      "id": "1464c7e632e100b3",
+      "title": "Renewing or buying insurance in 2027? 7 key changes",
+      "link": "https://economictimes.indiatimes.com/wealth/insure/7-key-insurance-changes-in-2026-including-mis-selling-penalties-better-protection-for-policyholders-new-health-claim-rules-and-new-motor-cover/articleshow/137128787.cms",
+      "summary": "",
+      "pub": "29 Dec 11:09 IST",
+      "pub_dt": "2026-12-29T05:39:18+00:00",
+      "sectors": [
+        "Banking"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Insurance regulatory changes for 2027 are macro-structural but lack specific quantified impact on profitability or growth; no stocks tagged for direct analysis.",
+        "stocks": {}
+      }
+    },
+    "199451e468ce7933": {
+      "id": "199451e468ce7933",
+      "title": "China curbs threaten desi mobile phone production",
+      "link": "https://economictimes.indiatimes.com/industry/cons-products/electronics/china-curbs-on-machinery-exports-threaten-indias-mobile-phone-production/articleshow/137120889.cms",
+      "summary": "",
+      "pub": "29 Dec 05:30 IST",
+      "pub_dt": "2026-12-29T00:00:00+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "China curbs on mobile phone production components are sector-level risks but lack specificity on affected Indian stocks or magnitude of impact; would need company-level exposure data to assess earnings effect.",
+        "stocks": {}
+      }
+    },
+    "15f9adbc80acaf22": {
+      "id": "15f9adbc80acaf22",
+      "title": "Gold &amp; silver prices today: Check city-wise rates",
+      "link": "https://economictimes.indiatimes.com/wealth/invest/gold-and-silver-rate-today-december-29-2026-in-delhi-chennai-hyderabad-and-bengaluru-at-ibja-joyalukkas-tanishq-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/137128690.cms",
+      "summary": "",
+      "pub": "29 Dec 11:06 IST",
+      "pub_dt": "2026-12-29T05:36:33+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Gold and silver price reporting is commodity price data with no direct connection to earnings or valuation of listed Indian equities without specific stock exposure provided.",
+        "stocks": {}
+      }
+    },
+    "71686197501906ab": {
+      "id": "71686197501906ab",
+      "title": "US strikes on Cuba draw global concern",
+      "link": "https://economictimes.indiatimes.com/news/international/world-news/us-strikes-cuba-canada-brazil-mexico-eu-and-african-union-urge-restraint/articleshow/137127356.cms",
+      "summary": "",
+      "pub": "29 Dec 09:55 IST",
+      "pub_dt": "2026-12-29T04:25:01+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "US-Cuba geopolitical tensions are macro-commentary with no direct or immediate impact on Indian equity earnings; would only matter if escalation triggers broader sanctions or trade disruptions.",
+        "stocks": {}
+      }
+    },
+    "4b327f3bdd6a3a67": {
+      "id": "4b327f3bdd6a3a67",
+      "title": "Star Trek star Eve Brenner death reason",
+      "link": "https://economictimes.indiatimes.com/news/new-updates/star-trek-actress-dies-death-reason-eve-brenner-who-began-acting-at-16-and-appeared-in-the-great-mouse-detective-several-hit-tv-shows-dies-at-101/articleshow/137128506.cms",
+      "summary": "",
+      "pub": "29 Dec 11:11 IST",
+      "pub_dt": "2026-12-29T05:41:37+00:00",
+      "sectors": [
+        "Autos"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Celebrity death is unrelated to auto sector fundamentals, earnings, or valuations. No material impact on Indian automotive stocks.",
+        "stocks": {}
+      }
+    },
+    "1539d6802b107792": {
+      "id": "1539d6802b107792",
+      "title": "Indian cricket in 2026: Cup of joy to Gambhir storm",
+      "link": "https://economictimes.indiatimes.com/news/sports/cricket/indian-cricket-in-2026-cup-of-joy-soorya-uday-before-a-gambhir-end/articleshow/137128537.cms",
+      "summary": "",
+      "pub": "29 Dec 10:55 IST",
+      "pub_dt": "2026-12-29T05:25:06+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Cricket governance commentary has no direct bearing on corporate earnings, margins, or growth for Indian equities. Sector-level impact is negligible.",
+        "stocks": {}
+      }
+    },
+    "5fa8c2988478ea7c": {
+      "id": "5fa8c2988478ea7c",
+      "title": "India's bullet train reality check",
+      "link": "https://economictimes.indiatimes.com/industry/transportation/railways/bullet-train-2027-just-50-km-to-begin-with-but-a-mountain-of-challenges-ahead-can-india-get-its-first-high-speed-service-on-track/articleshow/137127912.cms",
+      "summary": "",
+      "pub": "29 Dec 10:39 IST",
+      "pub_dt": "2026-12-29T05:09:21+00:00",
+      "sectors": [
+        "IT",
+        "Telecoms"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Bullet train infrastructure project delays/challenges affect macro sentiment but lack specificity on earnings impact for IT or telecom stocks. No concrete operational or revenue implications identified.",
+        "stocks": {}
+      }
+    },
+    "e0223fadc5765b99": {
+      "id": "e0223fadc5765b99",
+      "title": "Himanta Sarma's appeal: Grow your own vegetables",
+      "link": "https://economictimes.indiatimes.com/news/new-updates/himanta-biswa-sarmas-appeal-to-assam-residents-avoid-buying-vegetables-from-unknown-people-embrace-organic-farming-and-kitchen-gardening/articleshow/137127330.cms",
+      "summary": "",
+      "pub": "29 Dec 09:54 IST",
+      "pub_dt": "2026-12-29T04:24:48+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Agricultural policy commentary without stock-specific impact or sector relevance to listed equities. Macro sentiment only, no earnings linkage.",
+        "stocks": {}
+      }
+    },
+    "738d22e4040c82eb": {
+      "id": "738d22e4040c82eb",
+      "title": "Lucky the rooster gets grand birthday bash in Andhra",
+      "link": "https://economictimes.indiatimes.com/news/new-updates/nine-years-of-birthday-celebrations-a-gold-chain-2-kg-cake-and-silver-anklets-meet-lucky-the-pet-rooster-whose-special-day-is-celebrated-like-a-family-festival-in-andhra-pradesh/articleshow/137128191.cms",
+      "summary": "",
+      "pub": "29 Dec 10:49 IST",
+      "pub_dt": "2026-12-29T05:19:35+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Human interest story with no relevance to corporate earnings, valuations, or equity market dynamics.",
+        "stocks": {}
+      }
+    },
+    "3d9e26e54ae89846": {
+      "id": "3d9e26e54ae89846",
+      "title": "Another Indian bank reports cyber incident",
+      "link": "https://economictimes.indiatimes.com/industry/banking/finance/banking/bandhan-bank-detects-cyber-security-incident-says-banking-services-unaffected/articleshow/137125123.cms",
+      "summary": "Bandhan Bank detected a cyber security incident on Monday amid growing number of Indian banks facing similar threats across the country, including some major names like State Bank of India (SBI) and Axis Bank.The bank affirmed that its banking operations, including digital banking and payment services, remained unaffected.In a regulatory filing, the bank said it had taken necessary steps immediate",
+      "pub": "29 Dec 06:45 IST",
+      "pub_dt": "2026-12-29T01:15:45+00:00",
+      "sectors": [
+        "Banking",
+        "IT"
+      ],
+      "stocks": [
+        "Axis Bank",
+        "Bandhan Bank",
+        "SBI"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Multiple banking cyberattacks (Bandhan Bank, Axis Bank, SBI) create operational disruption risks, regulatory scrutiny, potential deposit outflows, and reputational damage despite near-term service restoration claims. Recent history shows escalating cyber incidents eroding investor confidence in banking sector resilience.",
+        "stocks": {
+          "Bandhan Bank": "negative",
+          "Axis Bank": "negative",
+          "SBI": "negative"
+        }
+      }
+    },
+    "6836d5092f1dea9e": {
+      "id": "6836d5092f1dea9e",
+      "title": "IIFL Finance shares jump 3% as Blackstone reaffirms Rs 5,000 crore investment despite tax overhang; Motilal Oswal revises target price",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/iifl-finance-shares-jump-3-as-blackstone-reaffirms-rs-5000-crore-investment-despite-tax-overhang-motilal-oswal-revises-target-price/articleshow/137127458.cms",
+      "summary": "The shares of IIFL Finance jumped around 3% on Tuesday after Blackstone reaffirmed its commitment to invest Rs 5,000 crore in the NBFC despite concerns over the Rs 9,292 crore tax demand notice.Blackstone will proceed with its proposed Rs 5,000 crore investment in the Indian firm once it receives approval from the Competition Commission of India (CCI), irrespective of the ongoing Income Tax procee",
+      "pub": "29 Dec 09:53 IST",
+      "pub_dt": "2026-12-29T04:23:39+00:00",
+      "sectors": [
+        "Autos",
+        "Banking"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "Blackstone's reaffirmed Rs 5,000 crore investment commitment despite tax overhang signals strong confidence in IIFL Finance's growth prospects and valuation. CCI approval path remains clear, reducing capital raise uncertainty and de-risking expansion plans.",
+        "stocks": {}
+      }
+    },
+    "afc6fba41db44202": {
+      "id": "afc6fba41db44202",
+      "title": "Vedanta Aluminium shares fall 3% as CFO Anup Agarwal resigns; coincides with buyback record date",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/vedanta-aluminium-shares-will-be-in-focus-for-these-2-reasons-heres-what-shareholders-should-know/articleshow/137126834.cms",
+      "summary": "Shares of Vedanta Aluminium Metal Ltd declined 3% to their day's low of Rs 339 on the BSE on Tuesday because the company’s buyback record date falls on the same day as a significant change in its senior management. Chief Financial Officer (CFO) Anup Agarwal has resigned, while Rahul Arora has been named interim CFO.In an exchange filing on December 28, Vedanta Aluminium Metal said Agarwal’s resign",
+      "pub": "29 Dec 09:10 IST",
+      "pub_dt": "2026-12-29T03:40:47+00:00",
+      "sectors": [
+        "IT",
+        "Materials"
+      ],
+      "stocks": [
+        "Vedanta"
+      ],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "CFO resignation amid buyback record date creates governance concerns and near-term sentiment headwinds, partially offsetting positive buyback signal. Interim CFO transition raises execution risk on strategic initiatives and financial planning continuity.",
+        "stocks": {
+          "Vedanta": "negative"
+        }
+      }
+    },
+    "53a4fbee23890e01": {
+      "id": "53a4fbee23890e01",
+      "title": "Down 59% in 2026! Inox Wind shares fall 6% today on profit booking | What should investors do?",
+      "link": "https://www.livemint.com/market/stock-market-news/down-59-in-2026-inox-wind-shares-fall-6-today-on-profit-booking-what-should-investors-do-11798522956249.html",
+      "summary": "Inox Wind shares opened at  ₹53.01 apiece on NSE today, as compared to previous close of  ₹53.90 on Monday and touched an intraday low of  ₹50.55 on December 29.",
+      "pub": "29 Dec 12:00 IST",
+      "pub_dt": "2026-12-29T06:30:26+00:00",
+      "sectors": [
+        "Autos"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "The 6% intraday decline appears to be profit-booking after a sharp rally, with no fundamental news disclosed. Without earnings/regulatory catalysts mentioned, this is a technical correction rather than a valuation or earnings event.",
+        "stocks": {}
+      }
+    },
+    "7e1f0746174214c5": {
+      "id": "7e1f0746174214c5",
+      "title": "Carlsberg vs United Breweries: Which beer stock deserves a place in your portfolio?",
+      "link": "https://www.livemint.com/market/stock-market-news/carlsberg-vs-united-breweries-which-beer-stock-deserves-a-place-in-your-portfolio-11798454123407.html",
+      "summary": "Carlsberg India boasts faster growth, stronger margins and a debt-free balance sheet, while United Breweries leads in scale and market share. Here's how the two beer makers compare on financial performance, valuations and growth prospects.",
+      "pub": "29 Dec 11:50 IST",
+      "pub_dt": "2026-12-29T06:20:20+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "This is a comparative valuation analysis article rather than news about a specific company catalyst. While it identifies Carlsberg's superior margins and growth, it's sector commentary for investor education without new earnings, regulatory, or competitive developments.",
+        "stocks": {}
+      }
+    },
+    "b910cff17588f6af": {
+      "id": "b910cff17588f6af",
+      "title": "101% return in 6 months: Divi’s Laboratories shares hit 52-week high—What's fuelling the pharma stock's rally?",
+      "link": "https://www.livemint.com/market/stock-market-news/101-return-in-6-months-divi-s-laboratories-shares-hit-52-week-high-whats-fuelling-the-pharma-stock-rally-outlook-11798522093441.html",
+      "summary": "Divi’s Laboratories shares hit a fresh 52-week high after rising nearly 3% in Tuesday trading. The stock has gained about 101% over six months, supported by optimism about the CDMO sector, recent results, peptide expansion and demand for complex medicines such as GLP-1 drugs.",
+      "pub": "29 Dec 11:39 IST",
+      "pub_dt": "2026-12-29T06:09:01+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "The 101% 6-month rally reflects strong fundamental tailwinds: CDMO sector optimism, peptide expansion, and GLP-1 drug demand are all earnings-accretive. The 52-week high signals continuation of a positive trend, though valuation may have stretched significantly.",
+        "stocks": {}
+      }
+    },
+    "1344cd85074befc7": {
+      "id": "1344cd85074befc7",
+      "title": "Indian equities have corrected, but are they cheap yet?",
+      "link": "https://www.livemint.com/market/stock-market-news/indian-equities-stock-market-correction-buying-opportunities-large-caps-11798483419626.html",
+      "summary": "The broad sell-off over the past year has brought some valuations into attractive territory, but earnings risks and pockets of rich pricing mean investors may need to be selective and brace for further downside, experts said.",
+      "pub": "29 Dec 11:33 IST",
+      "pub_dt": "2026-12-29T06:03:22+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "This is macro commentary on broad market valuations and earnings risks. While it identifies pockets of attractiveness post-correction, it's forward-looking guidance on market selection rather than company-specific news impacting earnings or growth.",
+        "stocks": {}
+      }
+    },
+    "641266329da744c4": {
+      "id": "641266329da744c4",
+      "title": "PNGS Reva Diamond Jewellery shares jump 17%, rally 58% from IPO price; can the surge continue? Key levels",
+      "link": "https://www.livemint.com/market/stock-market-news/pngs-reva-diamond-jewellery-shares-jump-17-rally-58-from-ipo-price-can-the-surge-continue-key-levels-11798521551454.html",
+      "summary": "PNGS Reva shares jumped nearly 17%, lifting gains to about 58% above their  ₹386 IPO price. The rally follows strong September-quarter results, including an 83.67% rise in net profit. Analysts say a sustained move above  ₹555–560 could confirm a breakout, while  ₹500 remains key support.",
+      "pub": "29 Dec 11:24 IST",
+      "pub_dt": "2026-12-29T05:54:34+00:00",
+      "sectors": [
+        "Autos",
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "The 83.67% net profit rise in Q3 is a strong fundamental driver behind the 58% IPO-to-current rally. The breakout above ₹555–560 signals continued momentum if technical resistance breaks, supporting further upside on earnings strength.",
+        "stocks": {}
+      }
+    },
+    "66b7fbe372a66ab6": {
+      "id": "66b7fbe372a66ab6",
+      "title": "US Markets: Best AI stock to buy in 2027 by Jefferies - It's neither Nvidia nor Anthropic; check share, target price",
+      "link": "https://www.livemint.com/market/stock-market-news/us-markets-best-ai-stock-to-buy-in-2027-by-jefferies-its-neither-nvidia-nor-anthropic-check-share-target-price-11798522687054.html",
+      "summary": "Best AI stock to buy in 2027: Jefferies has recommended buy rating on SpaceX stock. Jefferies' SpaceX stock price forecast of $210 implies an upside of 37%. SpaceX is now largely an AI company. SpaceX AI revenue accounted for 51% of its total revenue in Q3 earnings.&amp;nbsp;",
+      "pub": "29 Dec 11:19 IST",
+      "pub_dt": "2026-12-29T05:49:41+00:00",
+      "sectors": [
+        "Autos",
+        "IT",
+        "Materials"
+      ],
+      "stocks": [
+        "ACC"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "This is about SpaceX (US-listed, not Indian equity), not ACC. While it discusses AI as 51% of SpaceX revenue, the recent history shows ACC (tagged stock) faces headwinds from US-China chip tensions and regulatory risks. No direct positive/negative impact on ACC from this SpaceX recommendation.",
+        "stocks": {
+          "ACC": "neutral"
+        }
+      }
+    },
+    "28fb651875739918": {
+      "id": "28fb651875739918",
+      "title": "This Tata group stock falls over 5% today; what’s driving the decline? Experts weigh in",
+      "link": "https://www.livemint.com/market/stock-market-news/this-tata-group-stock-falls-over-5-today-what-s-driving-the-decline-experts-weigh-in-11798521537390.html",
+      "summary": "Tata Consumer Products shares fell over 5% on Tuesday. Read on to know what triggered the decline in the Tata group stock",
+      "pub": "29 Dec 11:09 IST",
+      "pub_dt": "2026-12-29T05:39:27+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "The 5%+ decline in Tata Consumer Products suggests profit-taking or negative sentiment, likely driven by either margin compression (beverage/FMCG inflation pressures), volume slowdown, or sector rotation. Without details, the direction suggests earnings or growth concerns.",
+        "stocks": {}
+      }
+    },
+    "143ab1b5f0b5fb99": {
+      "id": "143ab1b5f0b5fb99",
+      "title": "IREDA shares rise 4% today after 15% fall in 2026 | What's behind the rally? Check target price, stop-loss, returns",
+      "link": "https://www.livemint.com/market/stock-market-news/ireda-shares-rise-4-today-after-15-fall-in-2026-whats-behind-the-rally-today-check-target-returns-11798518994169.html",
+      "summary": "IREDA share price opened at  ₹114.30 apiece on NSE today, as compared to previous close of  ₹113.92 on Monday and touched an intraday high of  ₹119.90 on December 29.",
+      "pub": "29 Dec 10:56 IST",
+      "pub_dt": "2026-12-29T05:26:57+00:00",
+      "sectors": [
+        "Autos"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "mixed",
+        "reasoning": "IREDA's 4% intraday rally after a 15% annual decline signals technical recovery/short-covering rather than fundamental turnaround. The renewable energy financier faces macro headwinds (interest rate environment, project delays), but the bounce suggests oversold positioning or sector rotation into green energy stocks.",
+        "stocks": {}
+      }
+    },
+    "6e8860d543a454b3": {
+      "id": "6e8860d543a454b3",
+      "title": "A profitability test awaits: Can private banks sustain momentum?",
+      "link": "https://www.livemint.com/market/mark-to-market/private-banks-profitability-test-credit-growth-fy27-11798516938927.html",
+      "summary": "Monetary policy tightening, rising borrowing costs and new regulatory requirements on how banks recognize credit risk are likely to weigh on margins.",
+      "pub": "29 Dec 10:35 IST",
+      "pub_dt": "2026-12-29T05:05:39+00:00",
+      "sectors": [
+        "Banking",
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Monetary tightening, rising borrowing costs, and new credit risk recognition rules will compress net interest margins and profitability for private banks. This represents a headwind to earnings growth despite recent momentum, directly impacting ROA/ROE metrics.",
+        "stocks": {}
+      }
+    },
+    "406e874ba34e81cc": {
+      "id": "406e874ba34e81cc",
+      "title": "Ola Electric Mobility shares jump over 8% on F&amp;O inclusion: What changes for investors? Technical levels to watch",
+      "link": "https://www.livemint.com/market/stock-market-news/ola-electric-mobility-shares-jump-over-8-on-f-o-inclusion-what-changes-for-investors-technical-levels-to-watch-11798517303921.html",
+      "summary": "Ola Electric shares rose more than 8% after the NSE announced the stock will enter the futures and options segment on 27 January 2027. The move offers traders new ways to trade or hedge, but analysts say the stock’s broader technical trend remains weak.",
+      "pub": "29 Dec 10:29 IST",
+      "pub_dt": "2026-12-29T04:59:39+00:00",
+      "sectors": [
+        "Autos",
+        "E-Commerce",
+        "IT"
+      ],
+      "stocks": [
+        "Ola Electric"
+      ],
+      "macro": true,
+      "sentiment": {
+        "overall": "mixed",
+        "reasoning": "F&O inclusion on 27 Jan 2027 provides liquidity and institutional participation tailwinds, explaining the 8% spike. However, recent history shows the stock's underlying technical trend remains weak with deteriorating momentum, suggesting the rally may be technical/short-term rather than fundamental.",
+        "stocks": {
+          "Ola Electric": "mixed"
+        }
+      }
+    },
+    "2e40b69f654e7573": {
+      "id": "2e40b69f654e7573",
+      "title": "Cupid shares: 304% returns in 1 yr, stock price jumps 5% ahead of F&amp;O entry; what's next for this multibagger stock",
+      "link": "https://www.livemint.com/market/stock-market-news/cupid-shares-304-returns-in-1-year-stock-price-jumps-5-ahead-of-f-o-entry-whats-next-for-this-multibagger-stoc-11798519567253.html",
+      "summary": "Cupid Limited shares rebounded 5.58% on Tuesday after falling nearly 11% over two weeks. The stock will join the F&amp;amp;O segment from the January 2027 series, alongside six other companies, bringing the total number of F&amp;amp;O stocks to 232.",
+      "pub": "29 Dec 10:21 IST",
+      "pub_dt": "2026-12-29T04:51:53+00:00",
+      "sectors": [
+        "E-Commerce"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "F&O segment entry is a positive technical/liquidity catalyst driving the 5.58% rebound, but this is a capital market structural change, not an earnings or business fundamental. The 11% fall over two weeks prior suggests valuation concerns remain unaddressed.",
+        "stocks": {}
+      }
+    },
+    "748702d6bb356456": {
+      "id": "748702d6bb356456",
+      "title": "Cyient DLM shares crash 42% in 3 days;  ₹1,790 crore m-cap gone; what went wrong? Should you buy or sell or hold?",
+      "link": "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-crash-42-in-3-days-rs-1-790-crore-m-cap-gone-what-went-wrong-should-you-buy-or-sell-or-hold-11798518938567.html",
+      "summary": "Why Cyient DLM is down today: Cyient DLM shares have crashed 42% in just three days, erasing  ₹1,790 crore in its market cap. Notably, Cyient DLM has cut its revenue guidance, triggering a sell-off in the stoc.",
+      "pub": "29 Dec 10:09 IST",
+      "pub_dt": "2026-12-29T04:39:17+00:00",
+      "sectors": [
+        "Autos",
+        "IT"
+      ],
+      "stocks": [
+        "Cyient"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "42% crash in 3 days following FY27 revenue guidance cut (from 25-30% to 20-25% growth) and EBITDA margin compression (from 9-10% to 7.5-8%) directly signals earnings deterioration. The ₹1,790 crore market cap loss reflects material downward earnings/valuation reset.",
+        "stocks": {
+          "Cyient": "negative"
+        }
+      }
+    },
+    "88601525ce93ab84": {
+      "id": "88601525ce93ab84",
+      "title": "El Niño, warmer temperatures: Why climate risks may persist for India in 2027",
+      "link": "https://www.livemint.com/economy/india-el-nino-climate-risks-heat-water-stress-2027-11798518251399.html",
+      "summary": "India’s monsoon rainfall was 12.6% below normal in 2026, the weakest since 2015. With El Niño expected to persist into early 2027 and temperatures forecast to remain above normal through winter, climate-related pressures could continue into the year ahead.",
+      "pub": "29 Dec 11:52 IST",
+      "pub_dt": "2026-12-29T06:22:11+00:00",
+      "sectors": [
+        "IT",
+        "Industrials"
+      ],
+      "stocks": [
+        "BEL"
+      ],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Persistent El Niño effects and below-normal monsoon rainfall (12.6% deficit, weakest since 2015) pose macro headwinds for agriculture-linked sectors and manufacturing. BEL's recent history shows technical weakness amid broad market challenges; climate pressures add cyclical downside risk to industrial/defense sectors.",
+        "stocks": {
+          "BEL": "negative"
+        }
+      }
+    },
+    "c3836f5ee752c057": {
+      "id": "c3836f5ee752c057",
+      "title": "Platinum Equity eyes controlling stake in DifGen Pharma in $175 mn deal",
+      "link": "https://www.livemint.com/companies/news/platinum-equity-difgen-pharmaceuticals-175-million-deal-11798519256473.html",
+      "summary": "The development comes over two years after Platinum Equity acquired a controlling stake in Mumbai-based Inventia Healthcare’s core Oral Solid Dosage business in 2024 from InvAscent",
+      "pub": "29 Dec 11:59 IST",
+      "pub_dt": "2026-12-29T06:29:20+00:00",
+      "sectors": [
+        "Autos",
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "M&A activity by Platinum Equity acquiring controlling stake in DifGen Pharma represents sector consolidation but lacks direct impact on tagged stocks or specific earnings metrics. This is a sector-level transaction without named company exposure.",
+        "stocks": {}
+      }
+    },
+    "813452c318e01101": {
+      "id": "813452c318e01101",
+      "title": "‘Phuket has changed dramatically, and not for the better’: Zerodha's Nithin Kamath says amid Goa vs Phuket debate",
+      "link": "https://www.livemint.com/companies/people/phuket-has-changed-dramatically-and-not-for-the-better-zerodhas-nithin-kamath-says-amid-goa-vs-phuket-debate-11798523850076.html",
+      "summary": "Zerodha CEO Nithin Kamath says Phuket has changed dramatically after years of rapid tourism growth, with heavier crowds, traffic and construction. He worries development is damaging the island’s character, though he acknowledges that fewer visitors could hurt local livelihoods.",
+      "pub": "29 Dec 11:38 IST",
+      "pub_dt": "2026-12-29T06:08:02+00:00",
+      "sectors": [
+        "Autos"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "CEO commentary on tourism/infrastructure challenges in Phuket is a qualitative/thematic observation with no direct link to stock valuations, earnings, or operational metrics. It reflects macroeconomic sentiment but lacks quantifiable business impact.",
+        "stocks": {}
+      }
+    },
+    "efd11116df7ecd6f": {
+      "id": "efd11116df7ecd6f",
+      "title": "Who is Anup Agarwal? Vedanta Aluminium’s former CFO who stepped down effective immediately: Here’s why",
+      "link": "https://www.livemint.com/companies/people/who-is-anup-agarwal-vedanta-aluminium-s-former-cfo-who-stepped-down-effective-immediately-here-s-why-11798520028395.html",
+      "summary": "Vedanta Aluminium Metal CFO Anup Agarwal has resigned, effective December 28, 2026, citing long-term career aspirations and plans to pursue opportunities outside the company. The firm has appointed Rahul Arora as interim CFO until a successor is named.",
+      "pub": "29 Dec 10:35 IST",
+      "pub_dt": "2026-12-29T05:05:24+00:00",
+      "sectors": [
+        "Materials"
+      ],
+      "stocks": [
+        "Vedanta"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "CFO resignation on 28 Dec 2026 combined with a second CFO departure at Vedanta Oil & Gas on the same day signals governance instability and potential leadership/execution risks at Vedanta group level. This clouds the recent positive catalysts (₹3,400 crore buyback, FTSE inclusion) and suggests internal control concerns.",
+        "stocks": {
+          "Vedanta": "negative"
+        }
+      }
+    },
+    "2aa601206c6695dc": {
+      "id": "2aa601206c6695dc",
+      "title": "Chief Financial Officer of Vedanta Oil and Gas steps down - Who is Arpit Mundra and why did he resign?",
+      "link": "https://www.livemint.com/companies/people/chief-financial-officer-of-vedanta-oil-and-gas-steps-down-who-is-arpit-mundra-and-why-did-he-resign-11798518307473.html",
+      "summary": "Vedanta Oil and Gas CFO Arpit Mundra resigned on 17 December and will leave after business hours on 28 December to pursue opportunities outside the group. The company has not named a successor. Mundra joined Cairn in 2022 and brought more than 27 years of finance experience.",
+      "pub": "29 Dec 10:03 IST",
+      "pub_dt": "2026-12-29T04:33:26+00:00",
+      "sectors": [
+        "IT",
+        "Materials"
+      ],
+      "stocks": [
+        "Vedanta"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "CFO resignation at Vedanta Oil and Gas signals potential governance instability and operational uncertainty, particularly concerning given the concurrent CFO departure at Vedanta Aluminium Metal on the same day. This raises questions about financial controls, succession planning, and management confidence during a period when the demerged entity is establishing its standalone operations. The lack of a named successor adds to execution risk.",
+        "stocks": {
+          "Vedanta": "negative"
+        }
+      }
     }
   }
 }
