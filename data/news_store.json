@@ -629735,6 +629735,856 @@
         "reasoning": "A Shark Tank investment story in a private spice brand has no direct financial impact on any listed equity. While it highlights entrepreneurial activity and consumer brand building, it remains a standalone narrative with no earnings, valuation, or competitive implications for publicly traded companies.",
         "stocks": {}
       }
+    },
+    "b346ae9d2f0e8ba4": {
+      "id": "b346ae9d2f0e8ba4",
+      "title": "Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24%",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/gold-wasnt-the-only-safe-haven-to-disappoint-in-2026-these-6-defensive-stocks-also-fell-up-to-24/slideshow/137216990.cms",
+      "summary": "Gold surged nearly 75% in 2025 and hit record highs in January 2026, but had surrendered almost 30% by December. Defensive stocks, typically valued for steady earnings, also struggled through 2026 across technology, consumer goods and utilities. Infosys fell 24%, BPCL 23% and Tata Consultancy Services 22%; ITC declined 16%, Hindustan Unilever about 9%, and NTPC 6%. Year-end closes were Rs 1,086.40",
+      "pub": "01 Jan 11:20 IST",
+      "pub_dt": "2027-01-01T05:50:00+00:00",
+      "sectors": [
+        "Autos",
+        "IT",
+        "Industrials"
+      ],
+      "stocks": [
+        "Infosys",
+        "NTPC",
+        "TCS"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "All three IT/infrastructure stocks fell 6-24% in 2026 despite being defensive holdings, driven by: (1) TCS/Infosys hit by 90%+ collapse in H-1B registrations after Trump's $100k visa fee, directly threatening staffing and margins; (2) Infosys margin pressure from 4-6% salary hikes announced for Jan 2027 amid 33% stock decline; (3) NTPC down 6% but renewable subsidiary CEO appointment shows strategic positioning. However, TCS data centre investment (₹850cr) and Infosys's $1B+ cybersecurity business offer partial offsets. The 2026 underperformance marks a reversal from traditional defensive characteristics.",
+        "stocks": {
+          "Infosys": "negative",
+          "TCS": "negative",
+          "NTPC": "negative"
+        }
+      }
+    },
+    "09dea4841cad618c": {
+      "id": "09dea4841cad618c",
+      "title": "2027 US Markets Outlook: 10 factors Indian investors cannot afford to ignore",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/2027-us-markets-outlook-10-factors-indian-investors-cannot-afford-to-ignore/articleshow/137216468.cms",
+      "summary": "US earnings rose an estimated 34% in 2026, yet the S&amp;P 500 gained only 8.4%, or about 12.6% for Indian investors after the rupee's 4% fall. For 2027, analysts expect profit growth of 16.4%, while AI spending, Fed rate rises, a 5.04% 10-year yield, tariffs and the LRS rules are the main risks. The piece suggests spreading exposure across sectors, countries and currencies.",
+      "pub": "01 Jan 11:05 IST",
+      "pub_dt": "2027-01-01T05:35:39+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "US S&P 500 gained only 8.4% despite 34% earnings growth in 2026, signaling valuation compression and multiple contraction risk for 2027. For Indian investors, the rupee's 4% depreciation further eroded returns. For 2027, slower profit growth (16.4% vs 34%) combined with Fed rate hikes, 5.04% 10-year yields, tariffs, and rupee depreciation headwinds create a challenging backdrop for IT sector earnings and valuations. This represents a significant slowdown from 2026 momentum.",
+        "stocks": {}
+      }
+    },
+    "66cd5d4236d94e91": {
+      "id": "66cd5d4236d94e91",
+      "title": "Stocks to buy: Top recommendations by brokerages to light up your portfolio in 2027",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-top-recommendations-by-brokerages-to-light-up-your-portfolio-in-2027/slideshow/137216394.cms",
+      "summary": "Indian markets ended 2026 in the red amid global uncertainties, inflation and volatility. Leading brokerages remain optimistic about 2027, projecting Nifty targets and identifying promising stocks across key sectors.",
+      "pub": "01 Jan 10:38 IST",
+      "pub_dt": "2027-01-01T05:08:56+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Generic sector-level outlook commentary without specific stock recommendations or quantified targets. While brokerages remain optimistic for 2027 with Nifty targets, the absence of actionable guidance on specific holdings and the broad market's 2026 red close suggests cautious positioning.",
+        "stocks": {}
+      }
+    },
+    "61341782378cd0b5": {
+      "id": "61341782378cd0b5",
+      "title": "Stocks to buy in 2027! PL Capital selects Sona BLW, KEI Industries, 3 others as its top technical picks for new year",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-pl-capital-selects-sona-blw-kei-industries-3-others-as-its-top-technical-picks-for-new-year/slideshow/137216183.cms",
+      "summary": "PL Capital has named five Indian stocks as picks for 2027: Archean Chemicals, KEI Industries, Ramkrishna Industries, Sona Blw Precision Forgings and Zensar Technologies. The recommendations draw on chart patterns, support levels and indicators, and include targets and stop-losses. KEI needs to hold Rs 3,300, while Sona Blw is supported near its 20-day exponential moving average. Improving revenue ",
+      "pub": "01 Jan 10:25 IST",
+      "pub_dt": "2027-01-01T04:55:51+00:00",
+      "sectors": [
+        "Autos",
+        "Materials"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Technical-only recommendations based on chart patterns and support levels without fundamental analysis. While five stocks are identified as technical picks, the absence of earnings/growth catalysts and reliance purely on technical indicators suggests limited conviction on intrinsic value. Support levels and moving averages offer near-term trading signals but not investment theses.",
+        "stocks": {}
+      }
+    },
+    "6848b79161e77eba": {
+      "id": "6848b79161e77eba",
+      "title": "Bajaj Auto among 9 stocks showing White Marubozu Pattern. Do you own any?",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/bajaj-auto-among-9-stocks-showing-white-marubozu-pattern-do-you-own-any/slideshow/137215732.cms",
+      "summary": "Nine Nifty500 stocks appeared on StockEdge's White Marubozu bullish scan, a candlestick pattern that signals strong buying momentum through the session. Black Box led with a 6.47% gain, followed by Narayana Hrudayalaya at 4.67% and BSE at 4.64%, while Bajaj Auto, Brigade Enterprises and Indiamart Intermesh were also on the list.",
+      "pub": "01 Jan 09:59 IST",
+      "pub_dt": "2027-01-01T04:29:36+00:00",
+      "sectors": [
+        "Autos",
+        "E-Commerce",
+        "IT"
+      ],
+      "stocks": [
+        "Bajaj Auto",
+        "Indiamart"
+      ],
+      "macro": true,
+      "sentiment": {
+        "overall": "mixed",
+        "reasoning": "White Marubozu bullish candlestick pattern signals near-term momentum for Bajaj Auto and Indiamart, consistent with Jefferies' positive auto sector outlook (8-13% wholesale growth expected). However, this is a technical pattern-based call without fundamental support; auto sector faced muted 2026 performance. Pattern recognition offers short-term upside but risks reversal if broader market weakness resumes.",
+        "stocks": {
+          "Bajaj Auto": "positive",
+          "Indiamart": "positive"
+        }
+      }
+    },
+    "b4beea4a057b211f": {
+      "id": "b4beea4a057b211f",
+      "title": "Black Box among 3 stocks showing RSI Trending Up. Do you own any?",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/black-box-among-3-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/137215503.cms",
+      "summary": "Three Nifty500 stocks that gained over 6% featured in StockEdge's RSI Trending Up scan, as their Relative Strength Index crossed above 50 from below. KEI Industries showed the sharpest jump, with its RSI rising to 50.51 from 33.35, followed by Capri Global Capital and Black Box.",
+      "pub": "01 Jan 09:41 IST",
+      "pub_dt": "2027-01-01T04:11:42+00:00",
+      "sectors": [
+        "IT",
+        "Industrials"
+      ],
+      "stocks": [
+        "BEL"
+      ],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "BEL tagged in context of RSI Trending Up scan, but recent history overwhelmingly negative: sustained technical deterioration (closing below 200-DMA and VWAP), active selling pressure, loss of medium-term support, and negative correlation with broader PSU bank selloff. While RSI recovery above 50 offers short-term relief, it contradicts confirmed downtrend and fundamental weakness. Fed rate hike expectations will pressure BEL's IT and defence electronics demand.",
+        "stocks": {
+          "BEL": "negative"
+        }
+      }
+    },
+    "70cab4dc86c5dc84": {
+      "id": "70cab4dc86c5dc84",
+      "title": "Up to 480% returns: 10 SME IPOs that delivered bumper wealth to investors in 2026",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-480-returns-10-sme-ipos-that-delivered-bumper-wealth-to-investors-in-2026/slideshow/137215412.cms",
+      "summary": "India’s SME IPO market recorded 215 listings in 2026, raising Rs 10,315 crore, but nearly 58% of shares declined. Still, 24 offerings doubled investors’ money by year-end. Grover Jewells led the gainers with a 484.7% return as of December 31, followed by Apsis Aerocom at 468.2%. Tipco Engineering India and Vans Electroengineerings rose 398.3% and 389.9%, respectively.",
+      "pub": "01 Jan 09:30 IST",
+      "pub_dt": "2027-01-01T04:00:32+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "SME IPO market context shows 215 listings raised ₹10,315cr in 2026, but 58% of shares declined despite 24 offerings doubling investors' money. The concentration of extreme returns in few winners (484.7%, 468.2%) amid broad underperformance suggests a speculative market with high dispersion. Without specific stock analysis, this reflects sector-level volatility rather than bullish fundamentals.",
+        "stocks": {}
+      }
+    },
+    "6a21d47bbab201e5": {
+      "id": "6a21d47bbab201e5",
+      "title": "Markets are closed in Asia, set to reopen next week for new year",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/markets-are-closed-in-asia-set-to-reopen-next-week-for-new-year/articleshow/137214959.cms",
+      "summary": "Asian markets stayed closed for New Year’s Day as Wall Street ended 2026 broadly lower. All three major US indexes fell Thursday, leaving the S&amp;P 500 with its fourth monthly decline. Still, the Nasdaq rose 5.4% for the year and the Dow gained 3%. Investors tracked inflation, oil, currencies, Trump’s policies and rising Treasury yields; Asian exchanges were expected to reopen Monday.",
+      "pub": "01 Jan 09:03 IST",
+      "pub_dt": "2027-01-01T03:33:31+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Wall Street ended 2026 broadly lower with S&P 500's fourth monthly decline, signaling weakening momentum heading into 2027. While Nasdaq rose 5.4% YTD and Dow gained 3%, the month-end reversal suggests investor caution. Rising Treasury yields (tracked as key risk factor), inflation concerns, and Trump policy uncertainty create a risk-off backdrop for Asian markets' reopen. This macro headwind pressures Indian IT and export-oriented sectors.",
+        "stocks": {}
+      }
+    },
+    "2af524f1ca472c9d": {
+      "id": "2af524f1ca472c9d",
+      "title": "Stock Market Live Updates: Sensex erases all losses, rebounds 500 pts from day's low; Nifty reclaims 25,300",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms",
+      "summary": "",
+      "pub": "01 Jan 07:27 IST",
+      "pub_dt": "2027-01-01T01:57:46+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Broad market rebound of 500 points from day's low represents technical bounce but lacks fundamental catalyst. Without sector-specific drivers or earnings catalysts, this is a neutral intra-day trading event with no meaningful impact on valuations or forward guidance.",
+        "stocks": {}
+      }
+    },
+    "afb36fe173c6bbb4": {
+      "id": "afb36fe173c6bbb4",
+      "title": "Rupee starts 2027 in the red, falls 44 paise to 93.90 as oil surges on Iran tensions",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-in-the-red-falls-44-paise-to-93-90-as-oil-surges-on-iran-tensions/articleshow/137215765.cms",
+      "summary": "The rupee weakened 44 paise to 93.90 against the dollar as rising Brent crude prices and reports of possible strikes on Iran unsettled markets. Concerns about oil shipments through the Strait of Hormuz heightened worries over India's import bill, dollar demand and current account. The dollar index and Treasury yields climbed, while Indian benchmarks fell early; foreign investors still bought equit",
+      "pub": "01 Jan 10:10 IST",
+      "pub_dt": "2027-01-01T04:40:38+00:00",
+      "sectors": [
+        "IT",
+        "Materials",
+        "Telecoms"
+      ],
+      "stocks": [
+        "ACC"
+      ],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Rupee depreciation to 93.90 and oil price surge from Iran tensions create a dual headwind for ACC: higher imported raw material costs (particularly for cement) and elevated energy costs pressuring margins. Recent history shows ACC already breaching 200-DMA and closing below VWAP with confirmed downtrend; this macro deterioration extends negative momentum.",
+        "stocks": {
+          "ACC": "negative"
+        }
+      }
+    },
+    "4cf12317468d9113": {
+      "id": "4cf12317468d9113",
+      "title": "India bonds extend losses into 2027, track US Treasury yields, debt auction",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-extend-losses-into-2027-track-us-treasury-yields-debt-auction/articleshow/137215750.cms",
+      "summary": "Indian government bonds fell in 2027 as US Treasury yields climbed and oil prices rose, weakening sentiment. The 2036 bond yield reached 7.3376%, while New Delhi planned an auction of 360 billion rupees later that day. A trader said volumes would remain thin and the auction could proceed, as yields stood at levels considered decent. US Treasury yields ended 2026 at 5.",
+      "pub": "01 Jan 10:09 IST",
+      "pub_dt": "2027-01-01T04:39:46+00:00",
+      "sectors": [
+        "Autos",
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Rising US Treasury yields (up 71 bps in 2026) and elevated oil prices increase refinancing costs for Indian corporates and tighten liquidity. This headwind pressures valuations across sectors, particularly rate-sensitive IT and industrials, and signals continued RBI hawkishness limiting growth expectations.",
+        "stocks": {}
+      }
+    },
+    "8ed047bdc28974f7": {
+      "id": "8ed047bdc28974f7",
+      "title": "Rupee poised for muted kickoff to 2027, 94 support tipped to draw RBI defence",
+      "link": "https://economictimes.indiatimes.com/markets/forex/rupee-poised-for-muted-kickoff-to-2027-94-support-tipped-to-draw-rbi-defence/articleshow/137214900.cms",
+      "summary": "With rising oil prices and capital flight clouding sentiment, the rupee finished Thursday at 93.46 per dollar and is expected to open Friday around 93.55–93.60. Dealers anticipate official dollar sales if it approaches 94. The currency shed about four per cent in 2026 as Iran discussions and Houthi strikes lifted oil, while state-bank sales and currency swaps helped ease liquidity and forward-prem",
+      "pub": "01 Jan 09:02 IST",
+      "pub_dt": "2027-01-01T03:32:38+00:00",
+      "sectors": [
+        "Banking",
+        "IT",
+        "Industrials"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Rupee approaching 94 support level amid rising oil prices and capital outflows creates forex headwinds for Indian exporters (IT, auto) and increases import costs for materials-heavy sectors. RBI interventions may provide temporary support but structural weakness persists given external pressures.",
+        "stocks": {}
+      }
+    },
+    "5caa272252b61f01": {
+      "id": "5caa272252b61f01",
+      "title": "Oil, US yield surge to weigh on India bonds at 2027 start",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/oil-us-yield-surge-to-weigh-on-india-bonds-at-2027-start/articleshow/137214913.cms",
+      "summary": "Indian government bonds may begin Friday on a weaker footing as rising oil prices and US Treasury yields weigh on sentiment. The benchmark 2036 yield ended Thursday at 7.304%, up roughly 71 basis points in 2026. Inflation, costly energy and Reserve Bank rate hikes drove the rise, while upcoming state borrowing and Treasury bill plans could tighten liquidity and lift swap rates.",
+      "pub": "01 Jan 09:01 IST",
+      "pub_dt": "2027-01-01T03:31:59+00:00",
+      "sectors": [
+        "Banking"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Rising oil prices and US Treasury yields squeezing Indian government bond yields (2036 yield at 7.304%, up 71 bps YoY) will tighten liquidity and increase borrowing costs across the economy. Upcoming state borrowing adds to supply pressure, creating a macro headwind for rate-sensitive sectors including banking and industrials.",
+        "stocks": {}
+      }
+    },
+    "8840082e142acec0": {
+      "id": "8840082e142acec0",
+      "title": "Stock Market Live Updates: Sensex trades choppy, Nifty below 25,300; realty, media stocks slip",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms",
+      "summary": "",
+      "pub": "01 Jan 07:27 IST",
+      "pub_dt": "2027-01-01T01:57:46+00:00",
+      "sectors": [
+        "Industrials"
+      ],
+      "stocks": [
+        "BEL"
+      ],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "BEL's continued weakness amid choppy market trading (realty/media stocks slipping) aligns with established technical deterioration trend from recent history—multiple 200-DMA breakdowns, VWAP breaches, and PSU selling pressure. Absence of fundamental recovery catalysts suggests this downtrend remains intact.",
+        "stocks": {
+          "BEL": "negative"
+        }
+      }
+    },
+    "9be3e0c1b8660a1d": {
+      "id": "9be3e0c1b8660a1d",
+      "title": "India's growth seen moderating to 7% in 2027, inflation may ease to 4.5-5% by December: HSBC MF",
+      "link": "https://economictimes.indiatimes.com/news/economy/finance/india-gdp-growth-may-moderate-to-7-in-2027-as-inflation-eases-to-455-by-december-hsbc-mutual-fund/articleshow/137215655.cms",
+      "summary": "India's growth is expected to moderate to around seven per cent in 2027 as external pressures soften. Inflation may stay near six per cent initially, then ease to 4.5–5 per cent by December 2027. HSBC expects the Reserve Bank to pause at 6.25 per cent, though another increase remains possible. Fiscal consolidation is expected to continue, while implementation of the Eighth Pay Commission could add",
+      "pub": "01 Jan 10:02 IST",
+      "pub_dt": "2027-01-01T04:32:19+00:00",
+      "sectors": [
+        "Autos",
+        "Banking",
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "mixed",
+        "reasoning": "HSBC's 7% growth forecast for 2027 is marginally softer than historical trends, but expected inflation moderation to 4.5-5% by year-end and RBI pause at 6.25% could provide relief for margin-constrained sectors. However, Eighth Pay Commission implementation adds fiscal cost; this is constructive for select segments but not universally positive.",
+        "stocks": {}
+      }
+    },
+    "808de99bc1cb487f": {
+      "id": "808de99bc1cb487f",
+      "title": "Gurez avalanche: 107 rescued, 30 dead",
+      "link": "https://economictimes.indiatimes.com/news/india/gurez-avalanche-rescue-107-rescued-30-bodies-recovered-and-26-missing-as-army-and-iaf-continue-operations/articleshow/137216461.cms",
+      "summary": "",
+      "pub": "01 Jan 11:01 IST",
+      "pub_dt": "2027-01-01T05:31:23+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Natural disaster news with no direct linkage to equity market fundamentals or corporate earnings. Avalanche rescue operations are humanitarian events without bearing on stock valuations or sector-level dynamics.",
+        "stocks": {}
+      }
+    },
+    "ca1c91d6ba53980e": {
+      "id": "ca1c91d6ba53980e",
+      "title": "Rafales, subs &amp; more: India to go shopping in 2027",
+      "link": "https://economictimes.indiatimes.com/news/defence/indias-big-defence-shopping-list-for-2027-rs-3-25-lakh-cr-worth-rafale-jets-rs-70000-cr-worth-stealth-submarines-more/articleshow/137216238.cms",
+      "summary": "",
+      "pub": "01 Jan 11:17 IST",
+      "pub_dt": "2027-01-01T05:47:05+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Defence sector capex announcement is positive for long-term order flow but lacks immediate earnings catalyst. Without specific company names or timelines, impact on individual stocks cannot be quantified.",
+        "stocks": {}
+      }
+    },
+    "223e7e743b26dbff": {
+      "id": "223e7e743b26dbff",
+      "title": "Air India, IndiGo enter 2027 with a sigh of relief",
+      "link": "https://economictimes.indiatimes.com/industry/energy/oil-gas/jet-fuel-prices-cut-by-rs-19-68-per-litre-second-straight-monthly-reduction/articleshow/137214466.cms",
+      "summary": "",
+      "pub": "01 Jan 08:25 IST",
+      "pub_dt": "2027-01-01T02:55:23+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Article title suggests airline sector relief but sector tag is IT (likely data error). Without clarity on which airlines benefit from what relief, earnings/margin impact cannot be assessed. Requires more specificity.",
+        "stocks": {}
+      }
+    },
+    "17f5c12fcd973f60": {
+      "id": "17f5c12fcd973f60",
+      "title": "31 killed, 25 feared trapped in J&amp;K avalanche",
+      "link": "https://economictimes.indiatimes.com/news/india/31-killed-as-avalanche-buries-jk-village/articleshow/137214880.cms",
+      "summary": "",
+      "pub": "01 Jan 09:01 IST",
+      "pub_dt": "2027-01-01T03:31:01+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Natural disaster news has no direct bearing on listed company earnings, margins, or growth. This is a humanitarian event unrelated to equity fundamentals.",
+        "stocks": {}
+      }
+    },
+    "c5c5944d40f4b83c": {
+      "id": "c5c5944d40f4b83c",
+      "title": "From Scotch to Swiss watches, imports get a price cut",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/from-swiss-watches-to-british-cars-imports-could-get-cheaper-from-today/articleshow/137216370.cms",
+      "summary": "",
+      "pub": "01 Jan 10:59 IST",
+      "pub_dt": "2027-01-01T05:29:08+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Import price reductions benefit consumers and retail businesses but lack sector/stock specificity. Without identifying which companies benefit, valuation impact remains unclear.",
+        "stocks": {}
+      }
+    },
+    "58121bee9f122b52": {
+      "id": "58121bee9f122b52",
+      "title": "ICICI Bank restores digital banking services",
+      "link": "https://economictimes.indiatimes.com/industry/banking/finance/icici-bank-restores-digital-banking-services-after-technical-glitch-disrupts-access-on-new-years-eve/articleshow/137216579.cms",
+      "summary": "",
+      "pub": "01 Jan 11:07 IST",
+      "pub_dt": "2027-01-01T05:37:14+00:00",
+      "sectors": [
+        "Banking",
+        "IT"
+      ],
+      "stocks": [
+        "ICICI Bank"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "Service restoration after digital banking disruption is operationally positive and removes near-term execution risk. Recent analyst consensus (25 Dec) supported 20% upside in banking stocks; this demonstrates operational resilience and supports growth narrative for 2027.",
+        "stocks": {
+          "ICICI Bank": "positive"
+        }
+      }
+    },
+    "11478d4ab3e0c291": {
+      "id": "11478d4ab3e0c291",
+      "title": "Happy New Year: 110+ wishes, quotes &amp; messages",
+      "link": "https://economictimes.indiatimes.com/news/new-updates/happy-new-year-2027-wishes-110-best-messages-quotes-and-greetings-to-share-on-january-1/articleshow/137215718.cms",
+      "summary": "",
+      "pub": "01 Jan 10:12 IST",
+      "pub_dt": "2027-01-01T04:42:02+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Generic New Year greeting content has no equity market relevance or impact on company fundamentals.",
+        "stocks": {}
+      }
+    },
+    "96c82ea45b373c31": {
+      "id": "96c82ea45b373c31",
+      "title": "Muizzu turns up the anti-India heat before polls",
+      "link": "https://economictimes.indiatimes.com/news/india/maldives-president-muizzus-anti-india-rhetoric-part-of-his-pre-election-campaign-strategy/articleshow/137215443.cms",
+      "summary": "",
+      "pub": "01 Jan 09:46 IST",
+      "pub_dt": "2027-01-01T04:16:52+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Political tension headline lacks direct nexus to listed company earnings, margins, or sectoral growth. Geopolitical risk is typically priced into equities gradually and requires materialization into concrete policy/trade impact.",
+        "stocks": {}
+      }
+    },
+    "05c97a4e2e19d314": {
+      "id": "05c97a4e2e19d314",
+      "title": "Tax notice for cash deposit in NRO bank a/c",
+      "link": "https://economictimes.indiatimes.com/wealth/tax/nri-deposits-rs-4-35-lakh-cash-in-nro-account-during-26-day-india-visit-income-tax-dept-issues-unexplained-cash-notice-itat-ahmedabad-gives-relief/articleshow/137169671.cms",
+      "summary": "",
+      "pub": "01 Jan 07:00 IST",
+      "pub_dt": "2027-01-01T01:30:00+00:00",
+      "sectors": [
+        "Banking"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Tax notice on NRO deposits signals tighter regulatory scrutiny on informal capital flows. While sector-wide, this increases compliance costs and operational friction for banking entities managing NRO accounts, adding to regulatory headwinds.",
+        "stocks": {}
+      }
+    },
+    "994d9503ebf1b190": {
+      "id": "994d9503ebf1b190",
+      "title": "No imminent Iran strikes: Trump",
+      "link": "https://economictimes.indiatimes.com/news/international/world-news/trump-says-iran-strikes-are-not-imminent-but-warns-tehran-is-misbehaving/articleshow/137214885.cms",
+      "summary": "",
+      "pub": "01 Jan 09:02 IST",
+      "pub_dt": "2027-01-01T03:32:06+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Trump's statement of 'no imminent Iran strikes' reduces immediate geopolitical risk premium that had driven oil prices higher. However, this is a clarification rather than a fundamental shift, and underlying tensions remain, limiting downside relief for oil-sensitive sectors.",
+        "stocks": {}
+      }
+    },
+    "d94da51f91acf080": {
+      "id": "d94da51f91acf080",
+      "title": "Rajya Sabha gets a taxman as new Secretary-General",
+      "link": "https://economictimes.indiatimes.com/news/politics-and-nation/p-c-mody-relinquishes-charge-as-rajya-sabha-secretary-general/articleshow/137213382.cms",
+      "summary": "",
+      "pub": "01 Jan 06:07 IST",
+      "pub_dt": "2027-01-01T00:37:31+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Appointment of a taxman as Rajya Sabha Secretary-General has no direct impact on corporate earnings, margins, or growth trajectories. This is a procedural administrative change with no equity market implications.",
+        "stocks": {}
+      }
+    },
+    "2e1485b2a71a676f": {
+      "id": "2e1485b2a71a676f",
+      "title": "Amavasya January 2027: Date, timings and rituals",
+      "link": "https://economictimes.indiatimes.com/news/new-updates/amavasya-january-2027-check-date-tithi-timings-significance-puja-rituals-and-all-important-details/articleshow/137215149.cms",
+      "summary": "",
+      "pub": "01 Jan 09:28 IST",
+      "pub_dt": "2027-01-01T03:58:12+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Information about Amavasya (new moon) date and rituals is calendar/cultural information with no bearing on equity valuations, earnings, or business operations.",
+        "stocks": {}
+      }
+    },
+    "f765939afa0fffd5": {
+      "id": "f765939afa0fffd5",
+      "title": "BJP's road to 2029 leads through 2027",
+      "link": "https://economictimes.indiatimes.com/news/politics-and-nation/bjps-road-to-2029-general-elections-leads-through-2027-assembly-polls/articleshow/137214875.cms",
+      "summary": "New Delhi: From consolidating its support base and bringing in newer allies to ushering in new leadership, 2026 was a remarkable year for BJP, building on the success of its 2025 assembly election victories. Over the past two years, the party has come a long way, from winning 240 seats and falling short of a majority in the Lok Sabha to forming governments in most states with new allies and buildi",
+      "pub": "01 Jan 09:03 IST",
+      "pub_dt": "2027-01-01T03:33:06+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "BJP's political consolidation and 2026-2027 electoral strategy are macro-political developments. While they may provide policy continuity, without sector-specific or stock-specific details, there is no direct equity impact quantifiable at this time.",
+        "stocks": {}
+      }
+    },
+    "0b544985cc3e0662": {
+      "id": "0b544985cc3e0662",
+      "title": "Sensex falls 300 points, starts 2027 on sour note as oil rally rattles D-Street; Nifty below 25,200",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sensex-falls-300-points-starts-2027-on-sour-note-as-oil-rally-rattles-d-street-nifty-below-25200/articleshow/137215219.cms",
+      "summary": "The Indian stock market began 2027 on a negative note, with Sensex and Nifty slipping nearly half a percent each as oil prices surged 7% after reports of Trump seriously thinking about fresh strikes on Iran surfaced.At 9.25 AM, Sensex declined over 300 points to 81,925 while Nifty 50 dropped over 100 points to trade below the 25,200 level. This came after the benchmark indices ended 2026 more than",
+      "pub": "01 Jan 09:39 IST",
+      "pub_dt": "2027-01-01T04:09:04+00:00",
+      "sectors": [
+        "Autos",
+        "Industrials"
+      ],
+      "stocks": [
+        "BEL",
+        "HAL"
+      ],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Oil rally of 7% on Iran strike concerns directly pressures margins for non-oil-linked industrials and autos, while benefiting defense/aerospace plays like HAL. BEL's recent technical deterioration (below 200-DMA, negative breakouts) amid broader 300+ pt Sensex decline signals sustained selling pressure, negating any geopolitical upside.",
+        "stocks": {
+          "BEL": "negative",
+          "HAL": "positive"
+        }
+      }
+    },
+    "fc63dc959ec30e3c": {
+      "id": "fc63dc959ec30e3c",
+      "title": "Rekha Jhunjhunwala-backed Baazar Style shares hit 5% lower circuit ahead of board meet on fundraising, 1:5 stock split",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/rekha-jhunjhunwala-backed-baazar-style-shares-hit-5-lower-circuit-ahead-of-board-meet-on-fundraising-15-stock-split/articleshow/137215474.cms",
+      "summary": "The shares of Rekha Jhunjhunwala-backed Baazar Style Retail hit the 5% lower circuit at Rs 436 on the BSE on Friday, January 1, as the company’s board is set to meet today to consider and approve a fundraising proposal as well as a 1:5 stock split.This comes after the stock plunged more than 28% in just four sessions, with the selloff being exacerbated in the last two days of 2026 as Cupid, one of",
+      "pub": "01 Jan 09:50 IST",
+      "pub_dt": "2027-01-01T04:20:04+00:00",
+      "sectors": [
+        "E-Commerce",
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Baazar Style's 5% lower circuit and 28% plunge in 4 sessions reflects severe loss of investor confidence, likely driven by portfolio repositioning and broader retail/e-commerce sector weakness. Pending board meeting on fundraising and stock split suggests distress, with significant downside risk ahead.",
+        "stocks": {}
+      }
+    },
+    "ded43337d6a321cf": {
+      "id": "ded43337d6a321cf",
+      "title": "NSE market cap rises by 6% to  ₹501 lakh crore in 2026 despite Nifty's 3% fall: Key highlights",
+      "link": "https://www.livemint.com/market/stock-market-news/nse-market-cap-rises-by-6-to-rs-501-lakh-crore-in-2026-despite-niftys-3-fall-key-highlights-11798781285337.html",
+      "summary": "NSE market cap increased by 5.9% in 2026 to  ₹501 lakh crore, despite the benchmark Nifty 50 declining 3.1%. In 2025, the NSE market capitalisation was  ₹474 lakh crore.",
+      "pub": "01 Jan 11:26 IST",
+      "pub_dt": "2027-01-01T05:56:35+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "NSE market cap growth of 5.9% to ₹501 lakh crore in 2026 despite Nifty's 3.1% decline indicates strong earnings growth and earnings momentum offsetting valuation compression. This suggests underlying corporate health remains sound, supporting longer-term equity valuations.",
+        "stocks": {}
+      }
+    },
+    "02b8d96d34b4417c": {
+      "id": "02b8d96d34b4417c",
+      "title": "Shares of Polycab have corrected 25-30% from recent peak, what lies ahead for investors",
+      "link": "https://www.livemint.com/market/shares-of-polycab-have-corrected-25-30-from-recent-peak-what-lies-ahead-for-investors-11798697637947.html",
+      "summary": "Polycab’s 25–30% share-price decline reflects valuation compression and concerns over copper-led destocking, slower volume growth, and new competition from UltraTech, rather than weakening reported results.&amp;nbsp;",
+      "pub": "01 Jan 11:16 IST",
+      "pub_dt": "2027-01-01T05:46:29+00:00",
+      "sectors": [
+        "Materials"
+      ],
+      "stocks": [
+        "UltraTech"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "mixed",
+        "reasoning": "Polycab's 25-30% correction reflects valuation compression and copper-led destocking headwinds, but reported results remain intact. UltraTech's capacity expansion (₹13,779 cr) positions it to gain market share from Polycab's volume slowdown, but copper price volatility remains a near-term headwind for both players.",
+        "stocks": {
+          "UltraTech": "positive"
+        }
+      }
+    },
+    "c257fe3ddd36e9fe": {
+      "id": "c257fe3ddd36e9fe",
+      "title": "US stock markets prediction: Will Dow Jones, S&amp;P 500, Nasdaq face more selling in 2027? Forecast by experts on New Year",
+      "link": "https://www.livemint.com/market/stock-market-news/us-stock-market-dow-jones-sp-500-nasdaq-2027-experts-11798779466854.html",
+      "summary": "US stock market: Wall Street ended 2026 on a weak note as rising crude oil prices and US Treasury yields triggered selling. Will the Dow Jones, S&amp;amp;P 500 and Nasdaq see more selling in 2027? Experts weigh in.",
+      "pub": "01 Jan 11:12 IST",
+      "pub_dt": "2027-01-01T05:42:48+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Macro-level commentary on US market direction without specific Indian equity impact identified. Rising crude oil and Treasury yields are headwinds, but this is forward-looking speculation rather than company-specific or sector-specific catalyst. Indian IT and auto sectors may face headwinds from higher US rates, but impact is indirect and already priced into recent weakness.",
+        "stocks": {}
+      }
+    },
+    "913959b1981329ea": {
+      "id": "913959b1981329ea",
+      "title": "Ashok Leyland vs Maruti Suzuki vs Bajaj Auto vs Hero MotoCorp: Best auto stock to buy? Experts' views, target, stop-loss",
+      "link": "https://www.livemint.com/market/stock-market-news/ashok-leyland-vs-maruti-suzuki-vs-bajaj-auto-vs-hero-motocorp-best-auto-stock-to-buy-experts-views-target-stoploss-11798778132070.html",
+      "summary": "Ashok Leyland vs Maruti Suzuki vs Bajaj Auto vs Hero MotoCorp: Experts believe Hero MotoCorp shares are available at the cheapest earnings multiple",
+      "pub": "01 Jan 11:11 IST",
+      "pub_dt": "2027-01-01T05:41:43+00:00",
+      "sectors": [
+        "Autos",
+        "IT",
+        "Industrials"
+      ],
+      "stocks": [
+        "Ashok Leyland",
+        "BEL",
+        "Bajaj Auto",
+        "Hero MotoCorp",
+        "Maruti Suzuki"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "mixed",
+        "reasoning": "Expert commentary highlights Hero MotoCorp trading at lowest earnings multiple, suggesting valuation support, but recent history shows sustained technical deterioration across the sector (BEL below 200-DMA/VWAP, Ashok Leyland hitting 52-week lows with 17% declines). Jefferies' positive auto sector forecast for 2027 (8-13% growth) offers upside, but near-term technical breakdown and Nifty weakness below 25,100 creates downside risk. Mixed near-term vs. medium-term outlook.",
+        "stocks": {
+          "Ashok Leyland": "negative",
+          "BEL": "negative",
+          "Bajaj Auto": "neutral",
+          "Hero MotoCorp": "mixed",
+          "Maruti Suzuki": "neutral"
+        }
+      }
+    },
+    "657a296a5bf6caa1": {
+      "id": "657a296a5bf6caa1",
+      "title": "JBM Auto share price today jumps 7% on heavy volumes, stock defies 55% six-month slump - What’s driving the rally?",
+      "link": "https://www.livemint.com/market/stock-market-news/jbm-auto-share-price-today-jumps-7-on-heavy-volumes-stock-defies-55-six-month-slump-what-s-driving-the-rally-11798777229774.html",
+      "summary": "JBM Auto shares surged nearly 8.7% to  ₹470.05 in Friday intraday trading as volumes spiked, including an 8,758% jump in the one-week average volume difference. The stock was still down about 35% over six months.",
+      "pub": "01 Jan 10:34 IST",
+      "pub_dt": "2027-01-01T05:04:11+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "JBM Auto's 8.7% intraday surge on 8,758% spike in one-week average volume signals reversal of downtrend momentum despite 55% six-month decline. Heavy volume suggests institutional/informed buying at depressed valuations. Near-term technical reversal offset by longer-term underperformance, but immediate positive momentum evident.",
+        "stocks": {}
+      }
+    },
+    "048cc27294772338": {
+      "id": "048cc27294772338",
+      "title": "Real estate stock: Why does Motilal Oswal see 49% upside in this Aditya Birla Group company? Name changed in 2024",
+      "link": "https://www.livemint.com/market/stock-market-news/real-estate-stock-why-does-motilal-oswal-see-49-upside-in-this-aditya-birla-group-company-name-changed-in-2024-11798778819042.html",
+      "summary": "Stock to buy for long term: Motilal Oswal has recommended buy rating on Aditya Birla Real Estate stock. Notably, Century Textiles's name was changed to Aditya Birla Real Estate in 2024. The company sold its paper business to ITC recently.&amp;nbsp;",
+      "pub": "01 Jan 10:26 IST",
+      "pub_dt": "2027-01-01T04:56:24+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "Motilal Oswal's 49% upside target on Aditya Birla Real Estate reflects bullish stance post-restructuring (Century Textiles name change, paper business divestiture to ITC). Streamlined portfolio focused on real estate offers cleaner earnings visibility and growth acceleration, supporting valuation expansion. Corporate restructuring removal of non-core assets is accretive to shareholder value.",
+        "stocks": {}
+      }
+    },
+    "500ed831b95daadf": {
+      "id": "500ed831b95daadf",
+      "title": "36% crash in a month! Patanjali Foods shares rebound after falling 6% today | Should you buy, sell or hold?",
+      "link": "https://www.livemint.com/market/stock-market-news/36-crash-in-a-month-patanjali-foods-shares-rebound-after-falling-6-today-should-you-buy-sell-or-hold-11798776871347.html",
+      "summary": "The stock opened at  ₹252 apiece on the NSE, against its previous close of  ₹254 on Thursday. During the session, it touched an intraday high of  ₹254.65 and a low of  ₹252.",
+      "pub": "01 Jan 10:17 IST",
+      "pub_dt": "2027-01-01T04:47:29+00:00",
+      "sectors": [
+        "Autos",
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Patanjali Foods' 36% crash in one month signals severe loss of investor confidence and earnings/margin concerns. Near-term rebound does not offset fundamental deterioration or oversupply concerns in the sector. Stock remains under pressure despite any intraday volatility.",
+        "stocks": {}
+      }
+    },
+    "d6201ac460c96f1f": {
+      "id": "d6201ac460c96f1f",
+      "title": "Cupid shares: Up 7,600% in 5 years, multibagger stock crashes another 15% despite record Q3 forecast, down 53% in 3 days",
+      "link": "https://www.livemint.com/market/stock-market-news/cupid-shares-up-7-600-in-5-years-multibagger-stock-crashes-another-15-despite-record-q3-forecast-down-53-in-3-days-11798775171149.html",
+      "summary": "Cupid shares, which have rallied nearly 7,600% in five years, have crashed 53% in just three sessions since their F&amp;amp;O debut. Even the management’s record Q3 business forecast has failed to stem the sell-off",
+      "pub": "01 Jan 09:43 IST",
+      "pub_dt": "2027-01-01T04:13:26+00:00",
+      "sectors": [
+        "Autos",
+        "E-Commerce",
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Cupid's 53% crash in three days post-F&O debut reflects extreme de-rating and loss of retail premium despite management's record Q3 forecast. Heavy derivatives selling pressure and retail capitulation suggest valuation reset and potential earnings disappointment relative to expectations. Record business forecast failing to arrest decline signals deteriorating investor sentiment and execution risk.",
+        "stocks": {}
+      }
+    },
+    "e4d31cbb8bf6720a": {
+      "id": "e4d31cbb8bf6720a",
+      "title": "Dividend, buyback record date today, 1st January 2027: IRCTC, Kama Holdings; check details, history",
+      "link": "https://www.livemint.com/market/stock-market-news/dividend-buyback-record-date-today-1st-january-2027-irctc-kama-holdings-check-details-history-11798771642865.html",
+      "summary": "IRCTC has declared an interim dividend of  ₹6 per share, while Kama Holdings has announced a  ₹350 crore share buyback. January 1 is the record date for both corporate actions. Here’s a look at the details and the companies’ dividend and buyback history.",
+      "pub": "01 Jan 08:56 IST",
+      "pub_dt": "2027-01-01T03:26:43+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "IRCTC's ₹6 interim dividend and Kama Holdings' ₹350 crore buyback on record date (1-Jan-2027) are capital returns that support shareholder value. Dividend and buyback announcements reflect management confidence in cash generation and earnings stability, offering near-term support to valuations and cash returns to investors.",
+        "stocks": {}
+      }
+    },
+    "bb7511d4df86f34a": {
+      "id": "bb7511d4df86f34a",
+      "title": "US markets today: Why did Nasdaq, Dow Jones, S&amp;P 500 end 2026 in the red? 3 key factors for Wall Street's sell-off",
+      "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-why-did-nasdaq-dow-jones-and-s-p-500-end-2026-in-red-3-key-factors-behind-wall-streets-selloff-11798771720439.html",
+      "summary": "US markets today: The Dow Jones Industrial Average declined 0.88% to close at 49,520.78 on Thursday, December 31. The S&amp;amp;P 500 dropped 0.90% to 7,265.61, while the technology-heavy Nasdaq Composite fell 0.96% to 24,493.17.",
+      "pub": "01 Jan 08:46 IST",
+      "pub_dt": "2027-01-01T03:16:59+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "US markets' red close on December 31 (Nasdaq -0.96%, S&P 500 -0.90%, Dow -0.88%) on rising yields and crude oil prices signals headwind for Indian IT sector (forex pressure, higher borrowing costs) and energy-linked industrials. This extends recent Nifty weakness below 25,100 and reflects broader de-risking into 2027. Continuation of macro weakness, not reversal.",
+        "stocks": {}
+      }
+    },
+    "36c68bad26162900": {
+      "id": "36c68bad26162900",
+      "title": "'Setbacks charge very high fees': Anand Mahindra praises Minus Zero founder's candid account of shutting down startup",
+      "link": "https://www.livemint.com/companies/people/setbacks-charge-very-high-fees-anand-mahindra-praises-minus-zero-founders-candid-account-of-shutting-down-startup-11798780686871.html",
+      "summary": "Mahindra Group Chairman Anand Mahindra l said on X, “Most founders write their best narrative when they're raising money. @GagandeepReehal wrote his while winding his company down.”",
+      "pub": "01 Jan 10:56 IST",
+      "pub_dt": "2027-01-01T05:26:14+00:00",
+      "sectors": [
+        "Autos",
+        "IT",
+        "Industrials",
+        "Materials"
+      ],
+      "stocks": [
+        "ACC",
+        "HAL",
+        "M&M"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Anand Mahindra's praise for transparent founder communication about startup failures is a positive sentiment signal but has no direct operational impact on ACC, HAL, or M&M. The underlying Minus Zero shutdown (autonomous vehicle commercialization challenges) is negative for the auto sector broadly, but sentiment commentary alone does not materially affect earnings or valuations of these large-cap stocks.",
+        "stocks": {
+          "ACC": "neutral",
+          "HAL": "neutral",
+          "M&M": "neutral"
+        }
+      }
+    },
+    "f1786dac762221dd": {
+      "id": "f1786dac762221dd",
+      "title": "Zepto raises  ₹444 crore from existing backers in pre-IPO round, listing remains elusive",
+      "link": "https://www.livemint.com/companies/zepto-raises-444-crore-from-existing-backers-in-pre-ipo-round-listing-remains-elusive-11798778770354.html",
+      "summary": "Glade Brook led the placement, which also saw participation from Goodwater Capital, Avra Fund and other existing investors. Zepto has no immediate plans to revive its IPO.",
+      "pub": "01 Jan 10:47 IST",
+      "pub_dt": "2027-01-01T05:17:55+00:00",
+      "sectors": [
+        "Autos",
+        "IT",
+        "Materials"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Zepto's ₹444 crore fundraising from existing investors demonstrates access to capital but delayed IPO plans suggest investor caution on near-term public market entry. No direct impact on tagged stocks; this is a sector-level funding event for quick-commerce startups.",
+        "stocks": {}
+      }
+    },
+    "11e04307b07d5566": {
+      "id": "11e04307b07d5566",
+      "title": "Tata Trusts deadlock: Mumbai Charity Commissioner sets January 15 deadline to appoint three trustees",
+      "link": "https://www.livemint.com/companies/news/tata-trusts-deadlock-mumbai-charity-commissioner-sets-january-15-deadline-to-appoint-three-trustees-11798775861638.html",
+      "summary": "Legal expert HP Ranina said the Charity Commissioner had given the trust until January 15 to fill three vacancies arising from the retirements of Mehli Mistry, Darius Khambata and Venu Srinivasan.",
+      "pub": "01 Jan 09:33 IST",
+      "pub_dt": "2027-01-01T04:03:38+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Tata Trusts governance deadlock with January 15 deadline for trustee appointments is a corporate governance matter. While Tata Group entities are significant in Indian markets, this governance resolution does not materially impact near-term earnings, margins, or competitive dynamics of operating companies.",
+        "stocks": {}
+      }
+    },
+    "76aa79f5cb05b7c7": {
+      "id": "76aa79f5cb05b7c7",
+      "title": "Epiq Capital to launch $225 million third fund later this year",
+      "link": "https://www.livemint.com/companies/epiq-capital-rishi-navani-chinmay-katdare-indian-startups-venture-capital-growth-equity-lenskart-zepto-giva-ai-11798771730059.html",
+      "summary": "The growth investor, which has backed Lenskart and Zepto, has deployed two-thirds of its $225 million second fund and sees opportunities in AI and deep tech.",
+      "pub": "01 Jan 09:15 IST",
+      "pub_dt": "2027-01-01T03:45:02+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Epiq Capital's $225 million third fund launch targeting AI and deep tech demonstrates continued investor appetite for growth/tech sectors. No direct impact on tagged stocks; this is a broader ecosystem funding event with no material earnings implications for specific companies.",
+        "stocks": {}
+      }
     }
   }
 }
