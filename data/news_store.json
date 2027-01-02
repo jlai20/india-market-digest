@@ -632536,6 +632536,463 @@
         "reasoning": "Epiq Capital's third fund raise targeting AI and deep tech reflects investor confidence in the growth tech space, but this is a fund-level announcement with no direct impact on specific portfolio company valuations, earnings, or market dynamics at the stock level.",
         "stocks": {}
       }
+    },
+    "552708896f8f5f02": {
+      "id": "552708896f8f5f02",
+      "title": "IT stocks to buy in 2027: Nomura’s top stock picks with up to 67% upside potential",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/it-stocks-to-buy-in-2027-nomuras-top-stock-picks-with-up-to-67-upside-potential/slideshow/137239838.cms",
+      "summary": "Nomura has picked TCS, Infosys, Coforge and Sagility among its preferred IT stocks for 2027, with target prices indicating upside potential of up to 67% from current levels.",
+      "pub": "02 Jan 10:26 IST",
+      "pub_dt": "2027-01-02T04:56:12+00:00",
+      "sectors": [
+        "Autos",
+        "IT"
+      ],
+      "stocks": [
+        "Coforge",
+        "Infosys",
+        "TCS"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "mixed",
+        "reasoning": "Nomura's bullish 2027 targets offer upside catalysts, but recent history shows TCS and Infosys underperformed significantly in 2026 (down 33% and 20%+ respectively) despite analyst Buy calls. Near-term headwinds include H-1B visa restrictions (90%+ registration collapse), margin pressure from salary hikes (4-6%), and execution challenges (bench-warming at Infosys), which may delay the upside realization into 2027.",
+        "stocks": {
+          "TCS": "mixed",
+          "Infosys": "mixed",
+          "Coforge": "positive"
+        }
+      }
+    },
+    "dace0a37af0b5e4b": {
+      "id": "dace0a37af0b5e4b",
+      "title": "Energy Markets in 2026: Geopolitical shocks, supply disruptions and the outlook for 2027",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/energy-markets-in-2026-geopolitical-shocks-supply-disruptions-and-the-outlook-for-2027/articleshow/137239384.cms",
+      "summary": "Geopolitical tensions in West Asia drove Brent crude from $61 to $126 in 2026, while US natural gas remained relatively subdued. Recovering supplies and weaker demand could weigh on oil prices in 2027, with the EIA forecasting Brent to average $85 a barrel.",
+      "pub": "02 Jan 10:16 IST",
+      "pub_dt": "2027-01-02T04:46:23+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Sector-level commentary on oil price outlook (Brent forecast at $85/bbl in 2027 vs. $126 in 2026) provides macro context for energy-linked businesses, but is not directly material to Indian IT stocks or the broader Indian equity market without specific sectoral exposure data. The forecast of lower oil prices could modestly benefit discretionary demand but is not directly earnings-accretive to any tagged stocks.",
+        "stocks": {}
+      }
+    },
+    "3162c8e1efb3ec2d": {
+      "id": "3162c8e1efb3ec2d",
+      "title": "Weekly Winners! These 6 Nifty 500 stocks deliver double-digit gains; do you own any?",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-6-nifty-500-stocks-deliver-double-digit-gains-do-you-own-any/slideshow/137240072.cms",
+      "summary": "Six Nifty 500 stocks gained over 10% during the week despite a marginal decline in the benchmark index. Emami led the rally, followed by Tenneco Clean Air India.",
+      "pub": "02 Jan 10:52 IST",
+      "pub_dt": "2027-01-02T05:22:46+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Generic weekly stock performance note on Nifty 500 constituents without specific fundamental drivers or sectoral implications. Emami and Tenneco's gains appear disconnected from macro themes and lack context on earnings catalysts, making this a neutral data point.",
+        "stocks": {}
+      }
+    },
+    "a18430e5bffe2864": {
+      "id": "a18430e5bffe2864",
+      "title": "America drops 'Mother of all bombs' on Iran",
+      "link": "https://economictimes.indiatimes.com/news/defence/us-and-israel-launch-missile-and-drone-strikes-in-iran-trump-says/articleshow/137236729.cms",
+      "summary": "",
+      "pub": "02 Jan 06:12 IST",
+      "pub_dt": "2027-01-02T00:42:19+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Geopolitical headline with no direct link to Indian equity fundamentals, earnings, or valuation metrics provided. Impact on specific sectors or stocks cannot be assessed without context.",
+        "stocks": {}
+      }
+    },
+    "ee61f554d53c707d": {
+      "id": "ee61f554d53c707d",
+      "title": "Gold rates today: Check prices across brands",
+      "link": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-january-2-2027-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/137226698.cms",
+      "summary": "",
+      "pub": "02 Jan 10:06 IST",
+      "pub_dt": "2027-01-02T04:36:52+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Commodity price data without context to tagged stocks or sectoral impact. Mechanically neutral to equity valuations.",
+        "stocks": {}
+      }
+    },
+    "fe03d65d5df15324": {
+      "id": "fe03d65d5df15324",
+      "title": "India issues travel advisory for Indians in Israel",
+      "link": "https://economictimes.indiatimes.com/nri/latest-updates/us-iran-war-india-issues-advisory-for-indians-in-israel-urges-caution-and-warns-against-non-essential-travel/articleshow/137239169.cms",
+      "summary": "",
+      "pub": "02 Jan 10:08 IST",
+      "pub_dt": "2027-01-02T04:38:43+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Travel advisory is a general risk/precaution measure with no direct impact on earnings, margins, or competitive dynamics of Indian equities. No specific stock exposure identified.",
+        "stocks": {}
+      }
+    },
+    "e975a25a7f1a0581": {
+      "id": "e975a25a7f1a0581",
+      "title": "What's 'Mother of All Bombs', US used against Iran?",
+      "link": "https://economictimes.indiatimes.com/news/new-updates/us-drops-mother-of-all-bombs-on-iran-whats-moab-is-it-a-nuclear-bomb-its-destruction-power-and-how-it-differs-from-father-of-all-bombs/articleshow/137239008.cms",
+      "summary": "",
+      "pub": "02 Jan 10:04 IST",
+      "pub_dt": "2027-01-02T04:34:50+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Technical/military explainer on weapon systems with no direct linkage to Indian equity market fundamentals or tagged sectors. Geopolitical context only, no valuation impact quantifiable.",
+        "stocks": {}
+      }
+    },
+    "6cfb508016b03906": {
+      "id": "6cfb508016b03906",
+      "title": "70-30 chance that Khamenei has been killed: Trump",
+      "link": "https://economictimes.indiatimes.com/news/international/world-news/70-30-chance-that-iranian-leader-mojtaba-khamenei-has-been-killed-in-us-israel-strikes-claims-trump/articleshow/137238912.cms",
+      "summary": "",
+      "pub": "02 Jan 09:43 IST",
+      "pub_dt": "2027-01-02T04:13:56+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Speculative geopolitical headline with no direct earnings or valuation impact on Indian equities. Risk sentiment may temporarily weigh on equities but lacks fundamental materiality.",
+        "stocks": {}
+      }
+    },
+    "487db7be5c936f46": {
+      "id": "487db7be5c936f46",
+      "title": "Dubai Airport closed? What's the status of flights?",
+      "link": "https://economictimes.indiatimes.com/news/new-updates/dubai-airport-closed-whats-the-status-of-emirates-flights-heres-what-we-know-so-far/articleshow/137238740.cms",
+      "summary": "",
+      "pub": "02 Jan 09:36 IST",
+      "pub_dt": "2027-01-02T04:06:25+00:00",
+      "sectors": [
+        "IT",
+        "Industrials"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Dubai Airport closure is a macro/geopolitical event with potential indirect impact on IT and Industrial sectors through global trade and business continuity, but lacks direct earnings impact on specific Indian equities without stock-level clarity.",
+        "stocks": {}
+      }
+    },
+    "ef668fe3a518a683": {
+      "id": "ef668fe3a518a683",
+      "title": "PNB, Bank of India increase lending rates from Jan 1",
+      "link": "https://economictimes.indiatimes.com/wealth/borrow/pnb-bank-of-india-increase-lending-rates-from-january-1-2027-check-latest-loan-rates-from-new-year/articleshow/137226721.cms",
+      "summary": "",
+      "pub": "02 Jan 09:26 IST",
+      "pub_dt": "2027-01-02T03:56:59+00:00",
+      "sectors": [
+        "Banking"
+      ],
+      "stocks": [
+        "PNB"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "PNB's lending rate increase from Jan 1 will expand net interest margins on new advances, but recent history shows PNB is in a defensive posture (raising FD rates, special schemes compressing spreads). Rate hikes amid competitive deposit pressure suggest margin expansion will be modest, offsetting by higher cost of funds.",
+        "stocks": {
+          "PNB": "negative"
+        }
+      }
+    },
+    "7b8aa87def7cac44": {
+      "id": "7b8aa87def7cac44",
+      "title": "24 new aam aadmi Rajdhani trains coming soon",
+      "link": "https://economictimes.indiatimes.com/industry/transportation/railways/24-new-amrit-bharat-trains-coming-soon-railways-planning-faster-rajdhani-like-trains-for-aam-aadmi-at-nearly-one-third-fare/articleshow/137238182.cms",
+      "summary": "",
+      "pub": "02 Jan 09:00 IST",
+      "pub_dt": "2027-01-02T03:30:29+00:00",
+      "sectors": [
+        "IT",
+        "Telecoms"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "24 new Rajdhani trains is a capex announcement supporting railway/industrial stocks, but lacks direct sector-level clarity on which stocks benefit (rolling stock manufacturers, rail component suppliers unspecified).",
+        "stocks": {}
+      }
+    },
+    "1deb2342e817b056": {
+      "id": "1deb2342e817b056",
+      "title": "Senior Iran leader Jalili killed in US-Israel strike",
+      "link": "https://economictimes.indiatimes.com/news/defence/senior-iranian-leader-saeed-jalili-killed-in-us-israel-strike-idf-assessing-status-of-mojtaba-khamenei/articleshow/137238144.cms",
+      "summary": "",
+      "pub": "02 Jan 08:46 IST",
+      "pub_dt": "2027-01-02T03:16:21+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Senior Iran leader assassination is a geopolitical event that may increase oil volatility and Middle East tensions, but lacks direct Indian equity impact without sector/stock specificity and timing uncertainty.",
+        "stocks": {}
+      }
+    },
+    "5db42f4078ebd54f": {
+      "id": "5db42f4078ebd54f",
+      "title": "India scouts new shores as worker routes narrow",
+      "link": "https://economictimes.indiatimes.com/nri/work/as-traditional-destinations-tighten-india-looks-for-new-routes-for-its-workers/articleshow/137221262.cms",
+      "summary": "",
+      "pub": "02 Jan 08:00 IST",
+      "pub_dt": "2027-01-02T02:30:00+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "India scouting new worker routes suggests migration/labor policy shifts with potential macro impact on export competitiveness and IT/staffing costs, but too vague and sector-neutral without specific stock impact.",
+        "stocks": {}
+      }
+    },
+    "bfb10e7f9bb07e9f": {
+      "id": "bfb10e7f9bb07e9f",
+      "title": "Truck owner deposited ₹2.38cr, got notice, lost case",
+      "link": "https://economictimes.indiatimes.com/wealth/tax/owner-of-7-trucks-deposited-rs-2-38-crore-cash-in-bank-income-tax-department-deemed-rs-11-82-lakh-as-unsubstantiated-cash-he-gets-no-relief-in-itat-ranchi-for-this-reason/articleshow/137158832.cms",
+      "summary": "",
+      "pub": "02 Jan 08:30 IST",
+      "pub_dt": "2027-01-02T03:00:19+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Truck owner tax/regulatory case is a micro-level dispute with no clear systemic impact on listed logistics or transport operators without broader policy context.",
+        "stocks": {}
+      }
+    },
+    "56de167190e717af": {
+      "id": "56de167190e717af",
+      "title": "Are banks open or closed today, January 2, 2027?",
+      "link": "https://economictimes.indiatimes.com/wealth/save/saturday-bank-holiday-are-banks-open-or-closed-today-january-2-2027/articleshow/137226360.cms",
+      "summary": "",
+      "pub": "02 Jan 07:00 IST",
+      "pub_dt": "2027-01-02T01:30:00+00:00",
+      "sectors": [
+        "Banking"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Bank holiday status announcement is operational/calendar information with no earnings or valuation impact on banking stocks.",
+        "stocks": {}
+      }
+    },
+    "1cbd98dfeba5e2bf": {
+      "id": "1cbd98dfeba5e2bf",
+      "title": "Iran begins 'crushing response' to American strikes",
+      "link": "https://economictimes.indiatimes.com/news/defence/iran-begins-crushing-and-decisive-response-to-us-israel-strikes-warns-of-heavy-consequences/articleshow/137236859.cms",
+      "summary": "",
+      "pub": "02 Jan 06:20 IST",
+      "pub_dt": "2027-01-02T00:50:14+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Iran's military response threat is a geopolitical escalation that could increase oil volatility and energy prices, but lacks direct Indian equity impact without sector-specific clarity and remains event-contingent.",
+        "stocks": {}
+      }
+    },
+    "7925d7909d3cc7f3": {
+      "id": "7925d7909d3cc7f3",
+      "title": "6 killed, 20 hurt in fresh B'desh violence",
+      "link": "https://economictimes.indiatimes.com/news/international/world-news/6-killed-20-hurt-in-latest-violence-in-bangladesh-after-ex-premier-hasinas-failed-bid-to-end-exile/articleshow/137239181.cms",
+      "summary": "Dhaka: Security officials in central Bangladesh opened fire on the supporters of deposed Prime Minister Sheikh Hasina, leaving at least six people dead and 20 others injured, officials and local media reports said Saturday.The latest violence took place late Friday at Tungipara in Gopalganj district, Hasina's ancestral home, after her supporters attempted to take to the streets protesting against ",
+      "pub": "02 Jan 10:01 IST",
+      "pub_dt": "2027-01-02T04:31:10+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Bangladesh political violence is a geopolitical event with no direct impact on Indian IT sector earnings, margins, or growth. While it may create macro uncertainty, IT services derive revenue from global clients and are not operationally exposed to Bangladesh.",
+        "stocks": {}
+      }
+    },
+    "e3c0f06793c4ed23": {
+      "id": "e3c0f06793c4ed23",
+      "title": "Vikas Khemani’s Carnelian sees 12-15% returns from Indian equities in 2027, favours pharma, financials and manufacturing",
+      "link": "https://economictimes.indiatimes.com/mf/mf-news/vikas-khemanis-carnelian-sees-12-15-returns-from-indian-equities-in-2027-favours-pharma-financials-and-manufacturing/articleshow/137239517.cms",
+      "summary": "Vikas Khemani's Carnelian Capital expects Indian equities to deliver 12-15% returns in 2027, supported by earnings growth and favours pharma, financials and manufacturing, while cautioning that global headwinds and inflation could keep markets volatile.In its 2027 outlook, Carnelian said India's long-term structural growth story remains intact, supported by improving corporate earnings, a pickup i",
+      "pub": "02 Jan 10:24 IST",
+      "pub_dt": "2027-01-02T04:54:04+00:00",
+      "sectors": [
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "12-15% expected returns from Indian equities in 2027 with sector tailwinds (pharma, financials, manufacturing) support positive sentiment. This reflects analyst confidence in earnings recovery and valuations, which would benefit equity markets broadly despite near-term volatility.",
+        "stocks": {}
+      }
+    },
+    "9c36475441df033b": {
+      "id": "9c36475441df033b",
+      "title": "Energy Markets in 2026: Geopolitical Shocks, Supply Disruptions and the Outlook for 2027",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/energy-markets-in-2026-geopolitical-shocks-supply-disruptions-and-the-outlook-for-2027/articleshow/137239384.cms",
+      "summary": "Global energy markets experienced extraordinary volatility in 2026, with crude oil witnessing repeated price surges driven primarily by geopolitical tensions in West Asia. Brent crude, the international benchmark, started the year near $61 a barrel before climbing above $100 on several occasions as escalating tensions involving Israel, Iran and the United States raised fears of major supply disrup",
+      "pub": "02 Jan 10:16 IST",
+      "pub_dt": "2027-01-02T04:46:23+00:00",
+      "sectors": [
+        "Autos",
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "mixed",
+        "reasoning": "Energy price volatility (crude above $100) creates headwinds for auto and IT sectors through input cost pressures and rupee depreciation, but also supports energy/commodity plays. The geopolitical uncertainty reduces visibility on FY2027-28 earnings across these sectors.",
+        "stocks": {}
+      }
+    },
+    "b45f04f5f9228ccf": {
+      "id": "b45f04f5f9228ccf",
+      "title": "2027 Market Outlook: SAHI’s Gaurav Arora on top investment themes, hidden opportunities and sectors to watch on D-Street",
+      "link": "https://www.livemint.com/market/stock-market-news/2027-market-outlook-sahi-s-gaurav-arora-on-top-investment-themes-hidden-opportunities-and-sectors-to-watch-on-dstreet-11798862702447.html",
+      "summary": "SAHI’s Gaurav Arora expects 2027 markets to improve after a volatile start, supported by recovering earnings, lower valuations and a possible return of foreign investors. He favors banks, financials, infrastructure and electronics manufacturing, prefers gold among commodities.",
+      "pub": "02 Jan 10:18 IST",
+      "pub_dt": "2027-01-02T04:48:28+00:00",
+      "sectors": [
+        "Banking",
+        "Industrials"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "Positive outlook on banks, financials, infrastructure and electronics manufacturing with recovering earnings and lower valuations supports FY2027 growth. Foreign investor return and earnings recovery are tailwinds for these sectors, though dependent on macro stability.",
+        "stocks": {}
+      }
+    },
+    "5c6e2696696e5b4a": {
+      "id": "5c6e2696696e5b4a",
+      "title": "Bitcoin’s 2027 comeback: What could revive crypto markets after a bruising year | Experts flag 3 triggers to watch for",
+      "link": "https://www.livemint.com/market/cryptocurrency/bitcoins-2027-comeback-what-could-revive-crypto-markets-after-a-bruising-year-experts-flag-3-triggers-to-watch-for-11798860746958.html",
+      "summary": "Crypto’s 2027 recovery may depend on interest-rate expectations, Bitcoin regaining key price thresholds, and credible upgrades to counter quantum and AI security risks. Industry leaders say practical blockchain adoption could also help drive a comeback.",
+      "pub": "02 Jan 09:50 IST",
+      "pub_dt": "2027-01-02T04:20:43+00:00",
+      "sectors": [
+        "Autos",
+        "IT"
+      ],
+      "stocks": [],
+      "macro": false,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Bitcoin/crypto recovery in 2027 depends on external factors (interest rates, regulatory clarity, quantum security) rather than Indian equity fundamentals. While crypto-linked fintech plays exist, this headline has indirect sector impact only.",
+        "stocks": {}
+      }
+    },
+    "6cea79c88e76422f": {
+      "id": "6cea79c88e76422f",
+      "title": "Urban Co, Eternal shares: Top 2 stocks to buy on Mon; check expected returns, stop loss, target price by Chandan Taparia",
+      "link": "https://www.livemint.com/market/stock-market-news/urban-co-eternal-shares-top-2-stocks-to-buy-on-mon-check-expected-returns-stop-loss-target-price-by-chandan-taparia-11798860709607.html",
+      "summary": "Nifty 50, Sensex edged lower as Brent crude jumped 7% above $90 a barrel amid heightened Iran war tensions.The Nifty 50 closed at 25,275.50 and the Sensex at 82,154.55. Analyst Chandan Taparia recommended Urban Company and Eternal, with targets of  ₹225 and  ₹440, respectively.",
+      "pub": "02 Jan 09:30 IST",
+      "pub_dt": "2027-01-02T04:00:26+00:00",
+      "sectors": [],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "Brent crude spike to $90+ amid Iran tensions creates immediate headwind for Nifty 50/Sensex through rupee depreciation and input cost pressures. While analyst recommendations suggest tactical buying, the macro backdrop is deteriorating.",
+        "stocks": {}
+      }
+    },
+    "163d06635915fe45": {
+      "id": "163d06635915fe45",
+      "title": "Merger News: ACC-Ambuja Cements amalgamation becomes effective; check share swap ratio, record date",
+      "link": "https://www.livemint.com/companies/merger-news-acc-ambuja-cements-amalgamation-becomes-effective-check-share-swap-ratio-record-date-11798865708540.html",
+      "summary": "Merger News: Ambuja Cement and ACC merger has become effective from January 1, 2027. The merger record date is January 13. Ambuja Cements and ACC have also fixed the share swap ratio or the merger ratio. ACC will cease to exist as a separate listed company.",
+      "pub": "02 Jan 10:35 IST",
+      "pub_dt": "2027-01-02T05:05:05+00:00",
+      "sectors": [
+        "Materials"
+      ],
+      "stocks": [
+        "ACC",
+        "Ambuja"
+      ],
+      "macro": false,
+      "sentiment": {
+        "overall": "positive",
+        "reasoning": "ACC-Ambuja merger effective Jan 1, 2027 eliminates competition and unlocks cost synergies in a consolidating cement market. Ambuja's recent 4% pop and analyst bullish stance reflect positive sentiment on merger benefits; ACC ceasing as separate entity removes discount to intrinsic value.",
+        "stocks": {
+          "ACC": "positive",
+          "Ambuja": "positive"
+        }
+      }
+    },
+    "a417e221c2a90f5c": {
+      "id": "a417e221c2a90f5c",
+      "title": "BYD logs weakest sales growth in 6 years as China EV price war intensifies, overseas expansion slows",
+      "link": "https://www.livemint.com/companies/news/byd-logs-weakest-sales-growth-in-6-years-as-china-ev-price-war-intensifies-overseas-expansion-slows-11798858131955.html",
+      "summary": "BYD’s global sales rose just a little in 2026, reaching 4.6 million vehicles, as domestic competition intensified and overseas growth slowed.&amp;nbsp;",
+      "pub": "02 Jan 08:47 IST",
+      "pub_dt": "2027-01-02T03:17:46+00:00",
+      "sectors": [
+        "Autos"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "negative",
+        "reasoning": "BYD's weakest sales growth in 6 years (domestic EV price war + slowing overseas expansion) signals margin compression and market saturation. For Indian auto players, this signals intensifying global EV competition and compressed pricing power in coming years.",
+        "stocks": {}
+      }
+    },
+    "eb9e4c17095e3d87": {
+      "id": "eb9e4c17095e3d87",
+      "title": "Mumbai brothers eye  ₹1,000 crore revenue, IPO by expanding their fashion business that has stayed profitable every year",
+      "link": "https://www.livemint.com/companies/mumbai-brothers-eye-1-000-crore-revenue-ipo-by-expanding-their-fashion-business-that-has-stayed-profitable-every-year-11798859103169.html",
+      "summary": "Brothers Amar and Raghav Pawar founded Mumbai-based fashion brand Powerlook after struggling to find affordable, fashionable T-shirts.&amp;nbsp;",
+      "pub": "02 Jan 08:39 IST",
+      "pub_dt": "2027-01-02T03:09:17+00:00",
+      "sectors": [
+        "Autos",
+        "IT"
+      ],
+      "stocks": [],
+      "macro": true,
+      "sentiment": {
+        "overall": "neutral",
+        "reasoning": "Private company expansion news with IPO aspirations is sector-level positive for fashion/retail but has no direct impact on tagged auto/IT stocks. The consistent profitability demonstrates business resilience but is not material to the specified sectors.",
+        "stocks": {}
+      }
     }
   }
 }
